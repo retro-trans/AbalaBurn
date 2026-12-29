@@ -1,0 +1,15 @@
+# original game data and anything containing Japanese script (AGENTS.md)
+*.bin
+*.cue
+*.BIN
+work/source/
+work/output/
+work/emulator/
+work/playtests/
+incoming/
+*.log
+work/translation/**/*.json
+!work/translation/**/*.en.json
+__pycache__/
+*.sav
+*.mcd

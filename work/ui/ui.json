@@ -1,0 +1,2252 @@
+{
+ "0003-title-options": {
+  "screen": "Options",
+  "route": "title > Option",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aae8c",
+    "text": "Controller Setup",
+    "x": 137,
+    "y": 24,
+    "w": 162,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae7c",
+    "text": "Sound Type",
+    "x": 137,
+    "y": 40,
+    "w": 114,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf00",
+    "text": "Stereo",
+    "x": 393,
+    "y": 40,
+    "w": 64,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae74",
+    "text": "BGM",
+    "x": 137,
+    "y": 56,
+    "w": 38,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf14",
+    "text": "On",
+    "x": 393,
+    "y": 56,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafd0",
+    "text": "Story Mode",
+    "x": 121,
+    "y": 73,
+    "w": 112,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae6c",
+    "text": "Subtitles",
+    "x": 137,
+    "y": 89,
+    "w": 84,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf28",
+    "text": "Show",
+    "x": 393,
+    "y": 89,
+    "w": 50,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafe4",
+    "text": "Arcade Mode",
+    "x": 121,
+    "y": 106,
+    "w": 126,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae5c",
+    "text": "CPU Level",
+    "x": 137,
+    "y": 122,
+    "w": 96,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae50",
+    "text": "Rounds",
+    "x": 137,
+    "y": 138,
+    "w": 70,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae40",
+    "text": "Round Time",
+    "x": 137,
+    "y": 154,
+    "w": 110,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf54",
+    "text": "No Limit",
+    "x": 393,
+    "y": 154,
+    "w": 74,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae30",
+    "text": "Save/Load",
+    "x": 137,
+    "y": 172,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 137,
+    "y": 189,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 137,
+    "y": 206,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0004-title-controller-setup": {
+  "screen": "Controller Setup",
+  "route": "Option > Controller Setup",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aaee8, exe:ad2f8",
+    "text": "High Punch",
+    "x": 271,
+    "y": 46,
+    "w": 104,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaedc, exe:ad328",
+    "text": "Low Punch",
+    "x": 271,
+    "y": 63,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaed0",
+    "text": "High Kick",
+    "x": 282,
+    "y": 80,
+    "w": 82,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaec4",
+    "text": "Low Kick",
+    "x": 282,
+    "y": 97,
+    "w": 82,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaebc",
+    "text": "Guard",
+    "x": 295,
+    "y": 114,
+    "w": 56,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaeb0",
+    "text": "Jump",
+    "x": 297,
+    "y": 131,
+    "w": 50,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea8",
+    "text": "Turn Left",
+    "x": 277,
+    "y": 148,
+    "w": 92,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea0",
+    "text": "Turn Right",
+    "x": 273,
+    "y": 165,
+    "w": 100,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 245,
+    "y": 185,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 205,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0005-title-controller-setup-buttons-reassigned": {
+  "screen": "Controller Setup, buttons reassigned",
+  "route": "Option > Controller Setup > press another button",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aaee8, exe:ad2f8",
+    "text": "High Punch",
+    "x": 271,
+    "y": 46,
+    "w": 104,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaedc, exe:ad328",
+    "text": "Low Punch",
+    "x": 271,
+    "y": 63,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaed0",
+    "text": "High Kick",
+    "x": 282,
+    "y": 80,
+    "w": 82,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaec4",
+    "text": "Low Kick",
+    "x": 282,
+    "y": 97,
+    "w": 82,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaebc",
+    "text": "Guard",
+    "x": 295,
+    "y": 114,
+    "w": 56,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaeb0",
+    "text": "Jump",
+    "x": 297,
+    "y": 131,
+    "w": 50,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea8",
+    "text": "Turn Left",
+    "x": 277,
+    "y": 148,
+    "w": 92,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea0",
+    "text": "Turn Right",
+    "x": 273,
+    "y": 165,
+    "w": 100,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 245,
+    "y": 185,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 205,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0006-title-controller-setup-defaults-restored": {
+  "screen": "Controller Setup, defaults restored",
+  "route": "Option > Controller Setup > Default Settings",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aaee8, exe:ad2f8",
+    "text": "High Punch",
+    "x": 271,
+    "y": 46,
+    "w": 104,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaedc, exe:ad328",
+    "text": "Low Punch",
+    "x": 271,
+    "y": 63,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaed0",
+    "text": "High Kick",
+    "x": 282,
+    "y": 80,
+    "w": 82,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaec4",
+    "text": "Low Kick",
+    "x": 282,
+    "y": 97,
+    "w": 82,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaebc",
+    "text": "Guard",
+    "x": 295,
+    "y": 114,
+    "w": 56,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaeb0",
+    "text": "Jump",
+    "x": 297,
+    "y": 131,
+    "w": 50,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea8",
+    "text": "Turn Left",
+    "x": 277,
+    "y": 148,
+    "w": 92,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaea0",
+    "text": "Turn Right",
+    "x": 273,
+    "y": 165,
+    "w": 100,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 245,
+    "y": 185,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 205,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0007-title-memory-card-first-page": {
+  "screen": "Memory Card, first page",
+  "route": "Option > Save/Load",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad558",
+    "text": "Save",
+    "x": 299,
+    "y": 146,
+    "w": 46,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad560",
+    "text": "Load",
+    "x": 299,
+    "y": 174,
+    "w": 46,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0008-title-memory-card-checking": {
+  "screen": "Memory Card, checking",
+  "route": "Option > Save/Load > Save > slot 1",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7a0",
+    "text": "Checking the Memory Card.",
+    "x": 190,
+    "y": 90,
+    "w": 266,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0009-title-memory-card-still-checking": {
+  "screen": "Memory Card, still checking",
+  "route": "same",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7a0",
+    "text": "Checking the Memory Card.",
+    "x": 190,
+    "y": 90,
+    "w": 266,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0010-title-memory-card-slot-choice-again": {
+  "screen": "Memory Card, slot choice again",
+  "route": "same",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 175,
+    "y": 74,
+    "w": 296,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 188,
+    "y": 91,
+    "w": 268,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 224,
+    "y": 146,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 224,
+    "y": 174,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0011-title-memory-card-slot-choice-again": {
+  "screen": "Memory Card, slot choice again",
+  "route": "same",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 175,
+    "y": 74,
+    "w": 296,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 188,
+    "y": 91,
+    "w": 268,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 224,
+    "y": 146,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 224,
+    "y": 174,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0012-title-memory-card-overwrite-prompt": {
+  "screen": "Memory Card, overwrite prompt",
+  "route": "Option > Save/Load > Save > slot 1",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 305,
+    "y": 162,
+    "w": 34,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 312,
+    "y": 194,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0013-title-memory-card-saving": {
+  "screen": "Memory Card, saving",
+  "route": "... > Yes",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7c8",
+    "text": "Saving.",
+    "x": 290,
+    "y": 90,
+    "w": 66,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad7dc",
+    "text": "Do not remove the Memory Card.",
+    "x": 158,
+    "y": 122,
+    "w": 328,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0014-title-memory-card-still-saving": {
+  "screen": "Memory Card, still saving",
+  "route": "... > Yes",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7c8",
+    "text": "Saving.",
+    "x": 290,
+    "y": 90,
+    "w": 66,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad7dc",
+    "text": "Do not remove the Memory Card.",
+    "x": 158,
+    "y": 122,
+    "w": 328,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0015-title-options-cpu-level-changed": {
+  "screen": "Options, CPU Level changed",
+  "route": "Option",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aae8c",
+    "text": "Controller Setup",
+    "x": 137,
+    "y": 24,
+    "w": 162,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae7c",
+    "text": "Sound Type",
+    "x": 137,
+    "y": 40,
+    "w": 114,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf00",
+    "text": "Stereo",
+    "x": 393,
+    "y": 40,
+    "w": 64,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae74",
+    "text": "BGM",
+    "x": 137,
+    "y": 56,
+    "w": 38,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf14",
+    "text": "On",
+    "x": 393,
+    "y": 56,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafd0",
+    "text": "Story Mode",
+    "x": 121,
+    "y": 73,
+    "w": 112,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae6c",
+    "text": "Subtitles",
+    "x": 137,
+    "y": 89,
+    "w": 84,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf28",
+    "text": "Show",
+    "x": 393,
+    "y": 89,
+    "w": 50,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafe4",
+    "text": "Arcade Mode",
+    "x": 121,
+    "y": 106,
+    "w": 126,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae5c",
+    "text": "CPU Level",
+    "x": 137,
+    "y": 122,
+    "w": 96,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae50",
+    "text": "Rounds",
+    "x": 137,
+    "y": 138,
+    "w": 70,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae40",
+    "text": "Round Time",
+    "x": 137,
+    "y": 154,
+    "w": 110,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf54",
+    "text": "No Limit",
+    "x": 393,
+    "y": 154,
+    "w": 74,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae30",
+    "text": "Save/Load",
+    "x": 137,
+    "y": 172,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 137,
+    "y": 189,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 137,
+    "y": 206,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0016-title-memory-card-load-slot-choice": {
+  "screen": "Memory Card, load, slot choice",
+  "route": "Option > Save/Load > Load",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 175,
+    "y": 74,
+    "w": 296,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 188,
+    "y": 91,
+    "w": 268,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 224,
+    "y": 146,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 224,
+    "y": 174,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0017-title-memory-card-load-prompt": {
+  "screen": "Memory Card, load prompt",
+  "route": "same > slot 1",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad560",
+    "text": "Load",
+    "x": 213,
+    "y": 90,
+    "w": 46,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 305,
+    "y": 162,
+    "w": 34,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 312,
+    "y": 194,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0018-title-memory-card-loading": {
+  "screen": "Memory Card, loading",
+  "route": "Option > Save/Load > Load > Yes",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad938",
+    "text": "Load complete.",
+    "x": 250,
+    "y": 90,
+    "w": 146,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0019-title-options-after-loading-cpu-level-back-to-4": {
+  "screen": "Options after loading, CPU Level back to 4",
+  "route": "same",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aae8c",
+    "text": "Controller Setup",
+    "x": 137,
+    "y": 24,
+    "w": 162,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae7c",
+    "text": "Sound Type",
+    "x": 137,
+    "y": 40,
+    "w": 114,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf00",
+    "text": "Stereo",
+    "x": 393,
+    "y": 40,
+    "w": 64,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae74",
+    "text": "BGM",
+    "x": 137,
+    "y": 56,
+    "w": 38,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf14",
+    "text": "On",
+    "x": 393,
+    "y": 56,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafd0",
+    "text": "Story Mode",
+    "x": 121,
+    "y": 73,
+    "w": 112,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae6c",
+    "text": "Subtitles",
+    "x": 137,
+    "y": 89,
+    "w": 84,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf28",
+    "text": "Show",
+    "x": 393,
+    "y": 89,
+    "w": 50,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafe4",
+    "text": "Arcade Mode",
+    "x": 121,
+    "y": 106,
+    "w": 126,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae5c",
+    "text": "CPU Level",
+    "x": 137,
+    "y": 122,
+    "w": 96,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae50",
+    "text": "Rounds",
+    "x": 137,
+    "y": 138,
+    "w": 70,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae40",
+    "text": "Round Time",
+    "x": 137,
+    "y": 154,
+    "w": 110,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf54",
+    "text": "No Limit",
+    "x": 393,
+    "y": 154,
+    "w": 74,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae30",
+    "text": "Save/Load",
+    "x": 137,
+    "y": 172,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 137,
+    "y": 189,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 137,
+    "y": 206,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0020-title-memory-card-what-to-do": {
+  "screen": "Memory Card, what to do",
+  "route": "CPU Level back to 4",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad558",
+    "text": "Save",
+    "x": 299,
+    "y": 146,
+    "w": 46,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad560",
+    "text": "Load",
+    "x": 299,
+    "y": 174,
+    "w": 46,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0021-title-memory-card-no-card-in-slot-2": {
+  "screen": "Memory Card, no card in slot 2",
+  "route": "Option > Save/Load > Save > slot 2",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad580",
+    "text": "No Memory Card is inserted.",
+    "x": 183,
+    "y": 74,
+    "w": 280,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5a4",
+    "text": "Please insert a Memory Card into",
+    "x": 155,
+    "y": 106,
+    "w": 334,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 222,
+    "y": 123,
+    "w": 200,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0022-title-memory-card-no-card-in-slot-2-back-not-lit": {
+  "screen": "Memory Card, no card in slot 2, Back not lit",
+  "route": "same",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad580",
+    "text": "No Memory Card is inserted.",
+    "x": 183,
+    "y": 74,
+    "w": 280,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5a4",
+    "text": "Please insert a Memory Card into",
+    "x": 155,
+    "y": 106,
+    "w": 334,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 222,
+    "y": 123,
+    "w": 200,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0032-arcade-data-load-type-choice": {
+  "screen": "Data Load, type choice",
+  "route": "Arcade mode > Data Load",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ada18",
+    "text": "Choose the data to load.",
+    "x": 200,
+    "y": 82,
+    "w": 244,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ada3c",
+    "text": "Player Data",
+    "x": 265,
+    "y": 146,
+    "w": 114,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ada50",
+    "text": "Ranking Data",
+    "x": 260,
+    "y": 174,
+    "w": 124,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0034-arcade-data-load-slot-choice": {
+  "screen": "Data Load, slot choice",
+  "route": "... > 1P",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 175,
+    "y": 74,
+    "w": 296,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 188,
+    "y": 91,
+    "w": 268,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 224,
+    "y": 146,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 224,
+    "y": 174,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0035-arcade-data-load-checking-the-card": {
+  "screen": "Data Load, checking the card",
+  "route": "... > slot 1",
+  "build": "0.1.0-0c938c28",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7a0",
+    "text": "Checking the Memory Card.",
+    "x": 190,
+    "y": 90,
+    "w": 266,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0039-stage-1-status-page-1": {
+  "screen": "Status, page 1",
+  "route": "Pause > Status",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:abf18",
+    "text": "Closes this screen.",
+    "x": 55,
+    "y": 181,
+    "w": 94,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0040-stage-1-status-level-selected": {
+  "screen": "Status, Level selected",
+  "route": "Pause > Status > right",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:abebc",
+    "text": "Level",
+    "x": 55,
+    "y": 181,
+    "w": 26,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0041-stage-1-status-level-selected": {
+  "screen": "Status, Level selected",
+  "route": "Pause > Status > right",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:abebc",
+    "text": "Level",
+    "x": 55,
+    "y": 181,
+    "w": 26,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0042-stage-1-attack-list": {
+  "screen": "Attack list",
+  "route": "Pause > Attack",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:abd20",
+    "text": "Fireball Shot",
+    "x": 47,
+    "y": 42,
+    "w": 62,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:abd08",
+    "text": "Fire Wave Bomb",
+    "x": 47,
+    "y": 74,
+    "w": 78,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:abcf8",
+    "text": "Flare Bird",
+    "x": 47,
+    "y": 106,
+    "w": 48,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad3cc",
+    "text": "D-pad quarter circle, Punch",
+    "x": 55,
+    "y": 181,
+    "w": 134,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0043-stage-1-attack-list-unchanged-after-right": {
+  "screen": "Attack list, unchanged after right",
+  "route": "same > right",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:abd20",
+    "text": "Fireball Shot",
+    "x": 47,
+    "y": 42,
+    "w": 62,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:abd08",
+    "text": "Fire Wave Bomb",
+    "x": 47,
+    "y": 74,
+    "w": 78,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:abcf8",
+    "text": "Flare Bird",
+    "x": 47,
+    "y": 106,
+    "w": 48,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad3cc",
+    "text": "D-pad quarter circle, Punch",
+    "x": 55,
+    "y": 181,
+    "w": 134,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0044-stage-1-map": {
+  "screen": "Map",
+  "route": "Pause > Map",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ab38c, exe:ab89c",
+    "text": "Altar of Water  <Adina Island>",
+    "x": 85,
+    "y": 202,
+    "w": 147,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0045-stage-1-help": {
+  "screen": "Help",
+  "route": "Pause > Help",
+  "build": "0.1.0-a58ac1db",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "2614:02bc",
+    "text": "Leave the ship and set out to find",
+    "x": 55,
+    "y": 176,
+    "w": 171,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "2614:02a0",
+    "text": "the magic stones! Run all around!",
+    "x": 55,
+    "y": 193,
+    "w": 165,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0047-story-save-prompt-after-a-scene": {
+  "screen": "Save prompt after a scene",
+  "route": "scene 0:4",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ab91c, exe:ada64",
+    "text": "Save your data?",
+    "x": 55,
+    "y": 97,
+    "w": 81,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 103,
+    "y": 115,
+    "w": 17,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 183,
+    "y": 115,
+    "w": 11,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0048-story-player-save-first-page": {
+  "screen": "Player save, first page",
+  "route": "Save your data? > Yes",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 85,
+    "y": 74,
+    "w": 148,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 92,
+    "y": 91,
+    "w": 134,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 110,
+    "y": 146,
+    "w": 100,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 110,
+    "y": 174,
+    "w": 100,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 148,
+    "y": 202,
+    "w": 21,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0050-story-player-save-file-chosen": {
+  "screen": "Player save, file chosen",
+  "route": "... > file 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad818",
+    "text": "Save this data?",
+    "x": 121,
+    "y": 90,
+    "w": 76,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 150,
+    "y": 162,
+    "w": 17,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 153,
+    "y": 194,
+    "w": 11,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0051-story-player-save-prompt": {
+  "screen": "Player save, prompt",
+  "route": "same",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad818",
+    "text": "Save this data?",
+    "x": 121,
+    "y": 90,
+    "w": 76,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 150,
+    "y": 162,
+    "w": 17,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 153,
+    "y": 194,
+    "w": 11,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0052-story-player-save-saving": {
+  "screen": "Player save, saving",
+  "route": "... > Yes",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 320,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad7c8",
+    "text": "Saving.",
+    "x": 142,
+    "y": 90,
+    "w": 33,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad7dc",
+    "text": "Do not remove the Memory Card.",
+    "x": 77,
+    "y": 122,
+    "w": 164,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0055-story-continue-slot-choice": {
+  "screen": "Continue, slot choice",
+  "route": "Story mode > Continue",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad970",
+    "text": "Choose the Memory Card slot",
+    "x": 175,
+    "y": 74,
+    "w": 296,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad994",
+    "text": "that holds the card to use.",
+    "x": 188,
+    "y": 91,
+    "w": 268,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad5c4",
+    "text": "Memory Card slot 1.",
+    "x": 224,
+    "y": 146,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:ad5e0",
+    "text": "Memory Card slot 2.",
+    "x": 224,
+    "y": 174,
+    "w": 200,
+    "h": 11,
+    "score": 0.996
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0057-story-player-load-prompt": {
+  "screen": "Player load, prompt",
+  "route": "... > file 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad838",
+    "text": "Load this data?",
+    "x": 247,
+    "y": 90,
+    "w": 152,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab938, exe:ad568",
+    "text": "Yes",
+    "x": 305,
+    "y": 162,
+    "w": 34,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ab940, exe:ad570",
+    "text": "No",
+    "x": 312,
+    "y": 194,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0058-story-player-load-loading": {
+  "screen": "Player load, loading",
+  "route": "... > Yes",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad804",
+    "text": "Loading.",
+    "x": 284,
+    "y": 90,
+    "w": 78,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad7dc",
+    "text": "Do not remove the Memory Card.",
+    "x": 158,
+    "y": 122,
+    "w": 328,
+    "h": 11,
+    "score": 1.0
+   }
+  ]
+ },
+ "0059-title-options-final-build": {
+  "screen": "Options, final build",
+  "route": "title > Option",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:aae8c",
+    "text": "Controller Setup",
+    "x": 137,
+    "y": 24,
+    "w": 162,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae7c",
+    "text": "Sound Type",
+    "x": 137,
+    "y": 40,
+    "w": 114,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf00",
+    "text": "Stereo",
+    "x": 393,
+    "y": 40,
+    "w": 64,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae74",
+    "text": "BGM",
+    "x": 137,
+    "y": 56,
+    "w": 38,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf14",
+    "text": "On",
+    "x": 393,
+    "y": 56,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafd0",
+    "text": "Story Mode",
+    "x": 121,
+    "y": 73,
+    "w": 112,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae6c",
+    "text": "Subtitles",
+    "x": 137,
+    "y": 89,
+    "w": 84,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf28",
+    "text": "Show",
+    "x": 393,
+    "y": 89,
+    "w": 50,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aafe4",
+    "text": "Arcade Mode",
+    "x": 121,
+    "y": 106,
+    "w": 126,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae5c",
+    "text": "CPU Level",
+    "x": 137,
+    "y": 122,
+    "w": 96,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae50",
+    "text": "Rounds",
+    "x": 137,
+    "y": 138,
+    "w": 70,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae40",
+    "text": "Round Time",
+    "x": 137,
+    "y": 154,
+    "w": 110,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aaf54",
+    "text": "No Limit",
+    "x": 393,
+    "y": 154,
+    "w": 74,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae30",
+    "text": "Save/Load",
+    "x": 137,
+    "y": 172,
+    "w": 104,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae24",
+    "text": "Default Settings",
+    "x": 137,
+    "y": 189,
+    "w": 156,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 137,
+    "y": 206,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0060-title-memory-card-full-card": {
+  "screen": "Memory Card, full card",
+  "route": "Option > Save/Load > Save > slot 1, card with no free block",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad64c",
+    "text": "There are not enough free blocks.",
+    "x": 151,
+    "y": 42,
+    "w": 342,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad668",
+    "text": "This game uses 1 block.",
+    "x": 205,
+    "y": 74,
+    "w": 236,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad690",
+    "text": "Please insert a Memory Card with",
+    "x": 153,
+    "y": 106,
+    "w": 338,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad6b4",
+    "text": "a free block into slot 1,",
+    "x": 207,
+    "y": 123,
+    "w": 232,
+    "h": 10,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad6d8",
+    "text": "or delete any data you don't need",
+    "x": 151,
+    "y": 140,
+    "w": 342,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ad6fc",
+    "text": "on the Memory Card screen.",
+    "x": 181,
+    "y": 157,
+    "w": 282,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0061-title-memory-card-load-without-data": {
+  "screen": "Memory Card, load without data",
+  "route": "Option > Save/Load > Load > slot 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad894",
+    "text": "There is no options data.",
+    "x": 198,
+    "y": 90,
+    "w": 248,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0062-title-memory-card-no-options-data": {
+  "screen": "Memory Card, no options data",
+  "route": "Option > Save/Load > Load > slot 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad894",
+    "text": "There is no options data.",
+    "x": 198,
+    "y": 90,
+    "w": 248,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0063-title-memory-card-no-options-data": {
+  "screen": "Memory Card, no options data",
+  "route": "Option > Save/Load > Load > slot 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad894",
+    "text": "There is no options data.",
+    "x": 198,
+    "y": 90,
+    "w": 248,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0064-arcade-data-load-which-player-reworded": {
+  "screen": "Data Load, which player, reworded",
+  "route": "Data Load > Player Data",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ada80",
+    "text": "Which player will load?",
+    "x": 211,
+    "y": 74,
+    "w": 224,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ada04",
+    "text": "Please choose.",
+    "x": 250,
+    "y": 91,
+    "w": 146,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:ada98",
+    "text": "1P",
+    "x": 314,
+    "y": 146,
+    "w": 20,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:adaa0",
+    "text": "2P",
+    "x": 312,
+    "y": 174,
+    "w": 22,
+    "h": 9,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 202,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ },
+ "0065-arcade-data-load-no-player-data-blank-card": {
+  "screen": "Data Load, no player data (blank card)",
+  "route": "... > 1P > slot 1",
+  "build": "0.1.0-b7dc2cf6",
+  "width": 640,
+  "height": 224,
+  "elements": [
+   {
+    "id": "exe:ad8b8",
+    "text": "There is no player data.",
+    "x": 203,
+    "y": 90,
+    "w": 240,
+    "h": 11,
+    "score": 1.0
+   },
+   {
+    "id": "exe:aae1c, exe:ad578",
+    "text": "Back",
+    "x": 301,
+    "y": 194,
+    "w": 42,
+    "h": 9,
+    "score": 1.0
+   }
+  ]
+ }
+}

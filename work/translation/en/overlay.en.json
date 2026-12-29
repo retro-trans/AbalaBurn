@@ -1,0 +1,888 @@
+[
+ {
+  "id": "2613:02d4",
+  "fp": "17e87d2e9d"
+ },
+ {
+  "id": "2614:0004",
+  "fp": "b75bfe9954",
+  "en": "What is this???"
+ },
+ {
+  "id": "2614:0018",
+  "fp": "8f4668dbd6",
+  "en": "...I can't see any sky..."
+ },
+ {
+  "id": "2614:0034",
+  "fp": "169785ff80",
+  "en": "the sky. How lovely.\""
+ },
+ {
+  "id": "2614:0048",
+  "fp": "f60b259525",
+  "en": "\"Wow, amazing! I'm flying through"
+ },
+ {
+  "id": "2614:0068",
+  "fp": "f930979cd1",
+  "en": "Something is written here."
+ },
+ {
+  "id": "2614:007c",
+  "fp": "f2ad2624f3",
+  "en": "Saving often is the key to winning!"
+ },
+ {
+  "id": "2614:0098",
+  "fp": "24feb6b6d9",
+  "en": "That map is a save point."
+ },
+ {
+  "id": "2614:00b4",
+  "fp": "b643e5f982",
+  "en": "makes you walk! This is important!"
+ },
+ {
+  "id": "2614:00d0",
+  "fp": "9d7cedbe62",
+  "en": "\b held down plus the D-pad"
+ },
+ {
+  "id": "2614:00e8",
+  "fp": "d2db09be41",
+  "en": "\b is the Guard button!"
+ },
+ {
+  "id": "2614:00fc",
+  "fp": "7ff90d4eeb",
+  "en": "Here's some important advice!"
+ },
+ {
+  "id": "2614:0118",
+  "fp": "0b84b565b3",
+  "en": "Warm up on those rats over there!"
+ },
+ {
+  "id": "2614:0134",
+  "fp": "c786fb2671",
+  "en": "That's all you need for now."
+ },
+ {
+  "id": "2614:0150",
+  "fp": "9f00241de0",
+  "en": "\r is the Low Kick button!"
+ },
+ {
+  "id": "2614:0168",
+  "fp": "69458aab89",
+  "en": "\n is the High Punch button!"
+ },
+ {
+  "id": "2614:0180",
+  "fp": "3efd94a580",
+  "en": "\u000e\u000f are the Turn buttons!"
+ },
+ {
+  "id": "2614:0194",
+  "fp": "3048dc5478",
+  "en": "Use the D-pad to move!"
+ },
+ {
+  "id": "2614:01a8",
+  "fp": "1a028ceb1f",
+  "en": "Leave the ship and go exploring!"
+ },
+ {
+  "id": "2614:01bc",
+  "fp": "68f4fc049f",
+  "en": "Now then, we've reached Adina Island."
+ },
+ {
+  "id": "2614:01d8",
+  "fp": "14d95720d7",
+  "en": "\t is the Jump button!"
+ },
+ {
+  "id": "2614:01f0",
+  "fp": "0cc6b36b02",
+  "en": "Jump your way up the stairs!"
+ },
+ {
+  "id": "2614:020c",
+  "fp": "8eea05e12a",
+  "en": "With a ?, anything could happen!"
+ },
+ {
+  "id": "2614:0228",
+  "fp": "6c1f914b75",
+  "en": "The hourglass stops the enemies!"
+ },
+ {
+  "id": "2614:0244",
+  "fp": "583ac66853",
+  "en": "The purple jar fully restores health!"
+ },
+ {
+  "id": "2614:025c",
+  "fp": "f8a2e3cfa4",
+  "en": "Urk! Red medicine is poison!"
+ },
+ {
+  "id": "2614:0278",
+  "fp": "5b392f07f1",
+  "en": "Blue medicine restores health!"
+ },
+ {
+  "id": "2614:0290",
+  "fp": "ea7a28df49",
+  "en": "Look for the pier!"
+ },
+ {
+  "id": "2614:02a0",
+  "fp": "b70426bb0a",
+  "en": "the magic stones! Run all around!"
+ },
+ {
+  "id": "2614:02bc",
+  "fp": "04b5613c9d",
+  "en": "Leave the ship and set out to find"
+ },
+ {
+  "id": "2615:0004",
+  "fp": "a7e1258419",
+  "en": "will turn you right around!"
+ },
+ {
+  "id": "2615:0018",
+  "fp": "73cad41278",
+  "en": "\u000e\u000f pressed together"
+ },
+ {
+  "id": "2615:0030",
+  "fp": "9eec35c63d",
+  "en": "You don't need it, but it's handy:"
+ },
+ {
+  "id": "2615:004c",
+  "fp": "a67bded201",
+  "en": "It's sudden, but here's some advice."
+ },
+ {
+  "id": "2615:0068",
+  "fp": "c02fb740df",
+  "en": "choose Help!"
+ },
+ {
+  "id": "2615:0080",
+  "fp": "517d743d91",
+  "en": "If you don't know what to do,"
+ },
+ {
+  "id": "2615:009c",
+  "fp": "41774e5eb5",
+  "en": "button and choose Map!"
+ },
+ {
+  "id": "2615:00b8",
+  "fp": "9e4003d338",
+  "en": "If you get lost, press the Start"
+ },
+ {
+  "id": "2615:00d4",
+  "fp": "3e343b7acf",
+  "en": "Here's a little advice!"
+ },
+ {
+  "id": "2615:00f0",
+  "fp": "62df6ab0e1",
+  "en": "The 2nd stone is here, in Holy Valley!"
+ },
+ {
+  "id": "2615:010c",
+  "fp": "7e7da8a3cc",
+  "en": "Did that enemy just now write this?"
+ },
+ {
+  "id": "2615:0128",
+  "fp": "1097403763",
+  "en": "of this hole...?\""
+ },
+ {
+  "id": "2615:0144",
+  "fp": "4696c5fe92",
+  "en": "\"...Why can't I get out"
+ },
+ {
+  "id": "2615:0164",
+  "fp": "f930979cd1",
+  "en": "Something is written here."
+ },
+ {
+  "id": "2615:0178",
+  "fp": "121df05336",
+  "en": "try going up close to it!"
+ },
+ {
+  "id": "2615:0190",
+  "fp": "e18003d30b",
+  "en": "If you find something like a switch,"
+ },
+ {
+  "id": "2616:0004",
+  "fp": "14381ed01d",
+  "en": "you've done something else first!!!"
+ },
+ {
+  "id": "2616:0020",
+  "fp": "78ed9df011",
+  "en": "there are some you can't enter until"
+ },
+ {
+  "id": "2616:003c",
+  "fp": "9c2d06cb8c",
+  "en": "But it's good to remember that"
+ },
+ {
+  "id": "2616:0058",
+  "fp": "e225efadc1",
+  "en": "You can go inside every house!"
+ },
+ {
+  "id": "2616:0074",
+  "fp": "ec0ec7b270",
+  "en": "So here's yet more advice!"
+ },
+ {
+  "id": "2616:0090",
+  "fp": "fddca3dc6f",
+  "en": "The 3rd stone is on Selgeo Island!"
+ },
+ {
+  "id": "2616:00ac",
+  "fp": "96d214a0af",
+  "en": "This floor is going to fall!"
+ },
+ {
+  "id": "2616:00c8",
+  "fp": "c1929a90c9",
+  "en": "Your body feels lighter."
+ },
+ {
+  "id": "2616:00e4",
+  "fp": "235cc8d43b",
+  "en": "Got the Floorwalk Cloak!"
+ },
+ {
+  "id": "2616:0100",
+  "fp": "fa27eee02e",
+  "en": "make the floor fall... Any ideas?"
+ },
+ {
+  "id": "2616:011c",
+  "fp": "89702072e2",
+  "en": "If I were light enough not to"
+ },
+ {
+  "id": "2617:0004",
+  "fp": "e7931e9c48",
+  "en": "Can you feel a mother's love?"
+ },
+ {
+  "id": "2617:0020",
+  "fp": "dfda85b0f4",
+  "en": "............."
+ },
+ {
+  "id": "2617:003c",
+  "fp": "cf69e1a65d",
+  "en": "stay safe...\""
+ },
+ {
+  "id": "2617:0058",
+  "fp": "a65f09d347",
+  "en": "But please, let this child, at least,"
+ },
+ {
+  "id": "2617:0074",
+  "fp": "a64ff73e94",
+  "en": "to me."
+ },
+ {
+  "id": "2617:007c",
+  "fp": "3e0b4f5965",
+  "en": "\"I don't care what happens"
+ },
+ {
+  "id": "2617:0098",
+  "fp": "916842eb6f",
+  "en": "Something is written here."
+ },
+ {
+  "id": "2617:00ac",
+  "fp": "c8c61047ff",
+  "en": "call me any time with Help!"
+ },
+ {
+  "id": "2617:00c8",
+  "fp": "6dada7891a",
+  "en": "magic stones. Oh, and you can"
+ },
+ {
+  "id": "2617:00e4",
+  "fp": "2623fae8fb",
+  "en": "once you've collected a few more"
+ },
+ {
+  "id": "2617:0100",
+  "fp": "8c09ee91db",
+  "en": "...Let's see. You may find out"
+ },
+ {
+  "id": "2617:011c",
+  "fp": "f0920edf6c",
+  "en": "And how do I know so much?"
+ },
+ {
+  "id": "2617:0138",
+  "fp": "d3bd862126",
+  "en": "Huh? Who am I, you ask???"
+ },
+ {
+  "id": "2617:0158",
+  "fp": "d65f87a913",
+  "en": "\b held down plus the D-pad."
+ },
+ {
+  "id": "2617:0170",
+  "fp": "27841d98e8",
+  "en": "To adjust where you're standing, it's"
+ },
+ {
+  "id": "2617:018c",
+  "fp": "1079aa3fe6",
+  "en": "so I want you to remember this."
+ },
+ {
+  "id": "2617:01a8",
+  "fp": "d925c9380a",
+  "en": "Also, there are moving floors here,"
+ },
+ {
+  "id": "2617:01c4",
+  "fp": "d7fd0d8d67",
+  "en": "so run away! They're scary, right?"
+ },
+ {
+  "id": "2617:01e0",
+  "fp": "e6a8c617a7",
+  "en": "There are ghosts here,"
+ },
+ {
+  "id": "2617:01fc",
+  "fp": "54e823e22d",
+  "en": "And here's yet more advice!"
+ },
+ {
+  "id": "2617:0218",
+  "fp": "cdf8abf124",
+  "en": "The 4th stone is on Mt. Clome!"
+ },
+ {
+  "id": "2617:0234",
+  "fp": "143dbdce8a",
+  "en": "lets you walk!!!"
+ },
+ {
+  "id": "2617:0244",
+  "fp": "37d9b9588a",
+  "en": "\b held down plus the D-pad"
+ },
+ {
+  "id": "2618:0004",
+  "fp": "16deb3694b",
+  "en": "always bring good things!!!"
+ },
+ {
+  "id": "2618:001c",
+  "fp": "b14f511124",
+  "en": "appear when you beat enemies don't"
+ },
+ {
+  "id": "2618:0038",
+  "fp": "ed247bd9de",
+  "en": "Also, the \"? boxes\" that sometimes"
+ },
+ {
+  "id": "2618:0054",
+  "fp": "89b02ed053",
+  "en": "remember you can always see the Map!"
+ },
+ {
+  "id": "2618:0070",
+  "fp": "69c61242b9",
+  "en": "Even if you get lost in the forest,"
+ },
+ {
+  "id": "2618:008c",
+  "fp": "ec0ec7b270",
+  "en": "So here's yet more advice!"
+ },
+ {
+  "id": "2618:00a8",
+  "fp": "520309aea5",
+  "en": "The 5th stone is in Mislead Forest!"
+ },
+ {
+  "id": "2618:00c4",
+  "fp": "e6b79cd8e2",
+  "en": "Your health was restored."
+ },
+ {
+  "id": "2618:00d8",
+  "fp": "8ec5f6700d",
+  "en": "a lovely place that has a key."
+ },
+ {
+  "id": "2618:00f0",
+  "fp": "b6930d5d8d",
+  "en": "To repay you, I'll take you to"
+ },
+ {
+  "id": "2618:010c",
+  "fp": "62676286cb",
+  "en": "Thank you!"
+ },
+ {
+  "id": "2618:011c",
+  "fp": "15e0cd2ddc",
+  "en": "Take me to the healing spring."
+ },
+ {
+  "id": "2618:0138",
+  "fp": "950d821ae2",
+  "en": "I hurt my wing, and I can't fly."
+ },
+ {
+  "id": "2618:0154",
+  "fp": "696880f38f",
+  "en": "to the healing spring."
+ },
+ {
+  "id": "2618:016c",
+  "fp": "7188d8afd4",
+  "en": "Take the cute fairy"
+ },
+ {
+  "id": "2619:0004",
+  "fp": "8a7c6fe3db",
+  "en": "You're sucked into another dimension!"
+ },
+ {
+  "id": "2619:001c",
+  "fp": "3e64e74a48",
+  "en": "That's what it seems to say!"
+ },
+ {
+  "id": "2619:0038",
+  "fp": "5f1338df66",
+  "en": "\"I'm not moving yet!!!\""
+ },
+ {
+  "id": "2619:0054",
+  "fp": "6912a2aaad",
+  "en": "A commercial for something???"
+ },
+ {
+  "id": "2619:006c",
+  "fp": "a93fe05e46",
+  "en": "...What is this!?..."
+ },
+ {
+  "id": "2619:0084",
+  "fp": "0792a99955",
+  "en": "Service starts April 17, Gabu Year.\""
+ },
+ {
+  "id": "2619:00a0",
+  "fp": "726b3c3e02",
+  "en": "\"Go by Minecart!"
+ },
+ {
+  "id": "2619:00b4",
+  "fp": "0e1fb377d5",
+  "en": "Something is written here!"
+ },
+ {
+  "id": "2619:00c8",
+  "fp": "764c5e9bec",
+  "en": "me any time with Help!"
+ },
+ {
+  "id": "2619:00e4",
+  "fp": "e9915e743d",
+  "en": "a voice from the heavens. But call"
+ },
+ {
+  "id": "2619:0100",
+  "fp": "5a4e734a3b",
+  "en": "all I can do is help you as"
+ },
+ {
+  "id": "2619:011c",
+  "fp": "c5251041fb",
+  "en": "I couldn't seal Avis away, and now"
+ },
+ {
+  "id": "2619:0138",
+  "fp": "f3dd20b3f5",
+  "en": "who have met Lemuria..."
+ },
+ {
+  "id": "2619:0154",
+  "fp": "0b16e3221b",
+  "en": "...I'm one of the people"
+ },
+ {
+  "id": "2619:0170",
+  "fp": "bb34b35770",
+  "en": "Huh? Who am I, you ask?"
+ },
+ {
+  "id": "2619:0190",
+  "fp": "7282af5297",
+  "en": "you won't need any advice!"
+ },
+ {
+  "id": "2619:01a4",
+  "fp": "20d4acbfea",
+  "en": "Now that you've come this far,"
+ },
+ {
+  "id": "2619:01c0",
+  "fp": "8c73e452c3",
+  "en": "The 6th stone is on Gunrock Plain!"
+ },
+ {
+  "id": "2619:01dc",
+  "fp": "5b94408d98",
+  "en": "Let's give it a try!"
+ },
+ {
+  "id": "2619:01ec",
+  "fp": "c9fe404eec",
+  "en": "Can I break this rock???"
+ },
+ {
+  "id": "2619:0204",
+  "fp": "308bb1000f",
+  "en": "What should I blow up?"
+ },
+ {
+  "id": "2619:0220",
+  "fp": "609163de5d",
+  "en": "Got the Bomb!"
+ },
+ {
+  "id": "2619:0228",
+  "fp": "8ff6c5fad8",
+  "en": "How's the minecart doing?"
+ },
+ {
+  "id": "2619:0244",
+  "fp": "f4557f8015",
+  "en": "what would happen to the minecart?"
+ },
+ {
+  "id": "2619:0260",
+  "fp": "4a59114a1b",
+  "en": "If the rocks on the track were gone,"
+ },
+ {
+  "id": "2620:0004",
+  "fp": "83cda4761a",
+  "en": "in Arcade Mode!"
+ },
+ {
+  "id": "2620:001c",
+  "fp": "16eaa52674",
+  "en": "and something good will happen"
+ },
+ {
+  "id": "2620:0038",
+  "fp": "a0c60293dc",
+  "en": "Collect six medals of the same kind,"
+ },
+ {
+  "id": "2620:0054",
+  "fp": "113b7168df",
+  "en": "I bet you have a few medals by now."
+ },
+ {
+  "id": "2620:0070",
+  "fp": "484712887a",
+  "en": "Here's some advice you'll like."
+ },
+ {
+  "id": "2620:008c",
+  "fp": "07498caddd",
+  "en": "The 7th stone is in the Heat Desert!"
+ },
+ {
+  "id": "2620:00a8",
+  "fp": "abd8812088",
+  "en": "Even the lava won't feel hot!"
+ },
+ {
+  "id": "2620:00c0",
+  "fp": "5e2e10a750",
+  "en": "Got the Lava Boots!"
+ },
+ {
+  "id": "2621:0004",
+  "fp": "fcc0bdc91a",
+  "en": "       May they rest in peace."
+ },
+ {
+  "id": "2621:0020",
+  "fp": "e56f95cc91",
+  "en": "which you beat just now..."
+ },
+ {
+  "id": "2621:0038",
+  "fp": "b66db41865",
+  "en": "before its author became Tank No.28,"
+ },
+ {
+  "id": "2621:0054",
+  "fp": "e7d90a61cb",
+  "en": "Poor thing. This note was written"
+ },
+ {
+  "id": "2621:0070",
+  "fp": "2ab0e6e811",
+  "en": "    ...Scorpion...\""
+ },
+ {
+  "id": "2621:008c",
+  "fp": "03717db511",
+  "en": "Spirit Machina! Somebody help!"
+ },
+ {
+  "id": "2621:00a8",
+  "fp": "c064d58241",
+  "en": "I don't want to be the 28th"
+ },
+ {
+  "id": "2621:00c4",
+  "fp": "a79771b3fc",
+  "en": "\"I don't wanna be a robot!"
+ },
+ {
+  "id": "2621:00e0",
+  "fp": "f17c107565",
+  "en": "seal Avis away..."
+ },
+ {
+  "id": "2621:00f0",
+  "fp": "6483b89782",
+  "en": "I wasn't able to"
+ },
+ {
+  "id": "2621:010c",
+  "fp": "f27c3e2e52",
+  "en": "This is a note I left!"
+ },
+ {
+  "id": "2621:0128",
+  "fp": "2ceb3f3cd4",
+  "en": "will visit this world.\""
+ },
+ {
+  "id": "2621:013c",
+  "fp": "a1802faa05",
+  "en": "When that time comes, peace"
+ },
+ {
+  "id": "2621:0158",
+  "fp": "b33cb9138e",
+  "en": "\"I am Gabu Gabu!"
+ },
+ {
+  "id": "2621:0170",
+  "fp": "3be191ed3a",
+  "en": "in what looks like a mere dead end!"
+ },
+ {
+  "id": "2621:018c",
+  "fp": "f8da47addd",
+  "en": "Also, there may be some kind of note"
+ },
+ {
+  "id": "2621:01a8",
+  "fp": "d62d47e4a8",
+  "en": "courage and the way will open!"
+ },
+ {
+  "id": "2621:01c0",
+  "fp": "037188648f",
+  "en": "Even in dark places, go on with"
+ },
+ {
+  "id": "2621:01dc",
+  "fp": "919cc0cbd6",
+  "en": "Here's my last piece of advice!"
+ },
+ {
+  "id": "2621:01f8",
+  "fp": "aba30a21ea",
+  "en": "The last stone is in Mithril Mine!"
+ },
+ {
+  "id": "2621:0214",
+  "fp": "f94083daea",
+  "en": "Will you be all right?"
+ },
+ {
+  "id": "2621:022c",
+  "fp": "ded461acb8",
+  "en": "down to the underworld!"
+ },
+ {
+  "id": "2621:0240",
+  "fp": "96189238d2",
+  "en": "wish like this one, you'll be cast"
+ },
+ {
+  "id": "2621:025c",
+  "fp": "5312496845",
+  "en": "If Lemuria sees through a wicked"
+ },
+ {
+  "id": "2621:0278",
+  "fp": "460c17599d",
+  "en": "Gah ha ha!!!\""
+ },
+ {
+  "id": "2621:028c",
+  "fp": "ff22760028",
+  "en": "the women will all be mine."
+ },
+ {
+  "id": "2621:02a4",
+  "fp": "927f2b08fc",
+  "en": "Then this world, the money and"
+ },
+ {
+  "id": "2621:02c0",
+  "fp": "8a03df16f6",
+  "en": "more, and I'll meet Lemuria!"
+ },
+ {
+  "id": "2621:02d8",
+  "fp": "713da5e8da",
+  "en": "the legend of Lemuria. Just a bit"
+ },
+ {
+  "id": "2621:02f4",
+  "fp": "025af28f29",
+  "en": "I'm on a journey, chasing"
+ },
+ {
+  "id": "2621:0310",
+  "fp": "f2b533ccc7",
+  "en": "\"I am Gaba Gaba!"
+ },
+ {
+  "id": "2621:032c",
+  "fp": "f930979cd1",
+  "en": "Something is written here."
+ },
+ {
+  "id": "2621:0340",
+  "fp": "23eeb0339d",
+  "en": "See? It's done!♪"
+ },
+ {
+  "id": "2621:0354",
+  "fp": "b48e022eb6",
+  "en": "Hurry up and make the key!"
+ },
+ {
+  "id": "2621:0370",
+  "fp": "111a618fd2",
+  "en": "Okay, I'll start up the press."
+ },
+ {
+  "id": "2621:038c",
+  "fp": "83a640a391",
+  "en": "That's it, that's it!♪♪♪"
+ },
+ {
+  "id": "2621:03a0",
+  "fp": "004f8f3bdf",
+  "en": "You'll need materials for that."
+ },
+ {
+  "id": "2621:03b8",
+  "fp": "3c569bca68",
+  "en": "just make one."
+ },
+ {
+  "id": "2621:03c0",
+  "fp": "bb6183c271",
+  "en": "If you don't have a key,"
+ },
+ {
+  "id": "2621:03dc",
+  "fp": "056d861891",
+  "en": "You're filthy rich!!!"
+ },
+ {
+  "id": "2621:03f4",
+  "fp": "36537fc11f",
+  "en": "Got the Gold Bar!"
+ },
+ {
+  "id": "2621:03fc",
+  "fp": "32876927da",
+  "en": "           - Gabu Gabu, Help Desk"
+ },
+ {
+  "id": "2621:0418",
+  "fp": "4a6758f50c",
+  "en": "Do your best!"
+ },
+ {
+  "id": "2621:042c",
+  "fp": "32c0b88bf5",
+  "en": "Lemuria is close!"
+ },
+ {
+  "id": "2621:0438",
+  "fp": "483f4d42bc",
+  "en": "But you're almost there!"
+ },
+ {
+  "id": "2621:0454",
+  "fp": "a168a0cb2a",
+  "en": "lying around, and no enemy has one."
+ },
+ {
+  "id": "2621:0470",
+  "fp": "51ba24c390",
+  "en": "Hmm, I have no idea! There's no key"
+ },
+ {
+  "id": "2621:04a0",
+  "fp": "1b2bd193f1"
+ },
+ {
+  "id": "2621:04a8",
+  "fp": "1b2bd193f1"
+ },
+ {
+  "id": "2621:04b0",
+  "fp": "1b2bd193f1"
+ }
+]

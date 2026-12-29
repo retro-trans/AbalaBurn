@@ -1,0 +1,2473 @@
+[
+ {
+  "id": "exe:aae1c",
+  "fp": "60a1005be6",
+  "en": "Back"
+ },
+ {
+  "id": "exe:aae24",
+  "fp": "d2859dc1ad",
+  "en": "Default Settings"
+ },
+ {
+  "id": "exe:aae30",
+  "fp": "ca21bda349",
+  "en": "Save/Load"
+ },
+ {
+  "id": "exe:aae40",
+  "fp": "920c8807f4",
+  "en": "Round Time"
+ },
+ {
+  "id": "exe:aae50",
+  "fp": "39c67597bc",
+  "en": "Rounds"
+ },
+ {
+  "id": "exe:aae5c",
+  "fp": "7a5631916b",
+  "en": "CPU Level"
+ },
+ {
+  "id": "exe:aae6c",
+  "fp": "aaa5f2e9f0",
+  "en": "Subtitles"
+ },
+ {
+  "id": "exe:aae74",
+  "fp": "066e14c756",
+  "en": "BGM"
+ },
+ {
+  "id": "exe:aae7c",
+  "fp": "3c70117e59",
+  "en": "Sound Type"
+ },
+ {
+  "id": "exe:aae8c",
+  "fp": "fe267d1736",
+  "en": "Controller Setup"
+ },
+ {
+  "id": "exe:aaea0",
+  "fp": "99255b0bf0",
+  "en": "Turn Right"
+ },
+ {
+  "id": "exe:aaea8",
+  "fp": "e24cc074e3",
+  "en": "Turn Left"
+ },
+ {
+  "id": "exe:aaeb0",
+  "fp": "72846f25bf",
+  "en": "Jump"
+ },
+ {
+  "id": "exe:aaebc",
+  "fp": "5d6ebc9016",
+  "en": "Guard"
+ },
+ {
+  "id": "exe:aaec4",
+  "fp": "07b98a34c7",
+  "en": "Low Kick"
+ },
+ {
+  "id": "exe:aaed0",
+  "fp": "c2c0d98b70",
+  "en": "High Kick"
+ },
+ {
+  "id": "exe:aaedc",
+  "fp": "de0606a6ba",
+  "en": "Low Punch"
+ },
+ {
+  "id": "exe:aaee8",
+  "fp": "7611b24bc3",
+  "en": "High Punch"
+ },
+ {
+  "id": "exe:aaef4",
+  "fp": "aa8b7fd473",
+  "en": "Mono"
+ },
+ {
+  "id": "exe:aaf00",
+  "fp": "c77f009dc5",
+  "en": "Stereo"
+ },
+ {
+  "id": "exe:aaf0c",
+  "fp": "d33210ea88",
+  "en": "Off"
+ },
+ {
+  "id": "exe:aaf14",
+  "fp": "ef7eccad88",
+  "en": "On"
+ },
+ {
+  "id": "exe:aaf1c",
+  "fp": "ac4ee2ff3d",
+  "en": "Hide"
+ },
+ {
+  "id": "exe:aaf28",
+  "fp": "a1c14fd1e7",
+  "en": "Show"
+ },
+ {
+  "id": "exe:aaf34",
+  "fp": "15ab43c27b",
+  "en": "8"
+ },
+ {
+  "id": "exe:aaf38",
+  "fp": "10c2594499",
+  "en": "7"
+ },
+ {
+  "id": "exe:aaf3c",
+  "fp": "9747eb4798",
+  "en": "6"
+ },
+ {
+  "id": "exe:aaf40",
+  "fp": "e2d4a395cf",
+  "en": "5"
+ },
+ {
+  "id": "exe:aaf44",
+  "fp": "ba79c22538",
+  "en": "4"
+ },
+ {
+  "id": "exe:aaf48",
+  "fp": "ab8e882150",
+  "en": "3"
+ },
+ {
+  "id": "exe:aaf4c",
+  "fp": "ff37499c9f",
+  "en": "2"
+ },
+ {
+  "id": "exe:aaf50",
+  "fp": "b9f5f62320",
+  "en": "1"
+ },
+ {
+  "id": "exe:aaf54",
+  "fp": "58c08f948f",
+  "en": "No Limit"
+ },
+ {
+  "id": "exe:aaf5c",
+  "fp": "db87192d8f",
+  "en": "90"
+ },
+ {
+  "id": "exe:aaf64",
+  "fp": "899aeb7807",
+  "en": "60"
+ },
+ {
+  "id": "exe:aafd0",
+  "fp": "0c05e8184e",
+  "en": "Story Mode"
+ },
+ {
+  "id": "exe:aafe4",
+  "fp": "12ce7f3f00",
+  "en": "Arcade Mode"
+ },
+ {
+  "id": "exe:ab2a4",
+  "fp": "2f1e9cf032",
+  "en": "Needle Edge, the Demon Mountain"
+ },
+ {
+  "id": "exe:ab2bc",
+  "fp": "96024e4fb8",
+  "en": "Sanctuary"
+ },
+ {
+  "id": "exe:ab2c4",
+  "fp": "c7abcb10c9",
+  "en": "Altar of Steel  <Mithril Mine>"
+ },
+ {
+  "id": "exe:ab2e0",
+  "fp": "eae70d99cc",
+  "en": "Altar of Fire  <Heat Desert>"
+ },
+ {
+  "id": "exe:ab2fc",
+  "fp": "4bbf61cde1",
+  "en": "Altar of Earth  <Gunrock Plain>"
+ },
+ {
+  "id": "exe:ab31c",
+  "fp": "109bb514b5",
+  "en": "Altar of Green  <Mislead Forest>"
+ },
+ {
+  "id": "exe:ab338",
+  "fp": "de50acc87f",
+  "en": "Altar of Time  <Mt. Clome>"
+ },
+ {
+  "id": "exe:ab358",
+  "fp": "7a3dcaea4d",
+  "en": "Altar of Wind  <Selgeo Island>"
+ },
+ {
+  "id": "exe:ab374",
+  "fp": "9b49b1f4e3",
+  "en": "Altar of Thunder  <Holy Valley>"
+ },
+ {
+  "id": "exe:ab38c",
+  "fp": "9bdf429805",
+  "en": "Altar of Water  <Adina Island>"
+ },
+ {
+  "id": "exe:ab510",
+  "fp": "13073f1807",
+  "en": "Aquila"
+ },
+ {
+  "id": "exe:ab518",
+  "fp": "705243fd92",
+  "en": "Nate"
+ },
+ {
+  "id": "exe:ab520",
+  "fp": "c8044321f4",
+  "en": "Pooly"
+ },
+ {
+  "id": "exe:ab52c",
+  "fp": "e486182744",
+  "en": "Bian"
+ },
+ {
+  "id": "exe:ab538",
+  "fp": "9c3c72399d",
+  "en": "Rose"
+ },
+ {
+  "id": "exe:ab540",
+  "fp": "572378375d",
+  "en": "Kleude"
+ },
+ {
+  "id": "exe:ab54c",
+  "fp": "efaef1d292",
+  "en": "Ariel"
+ },
+ {
+  "id": "exe:ab558",
+  "fp": "0982362f00",
+  "en": "Blood"
+ },
+ {
+  "id": "exe:ab57c",
+  "fp": "478c58cf04",
+  "en": "AbalaBurn Options/Ranking"
+ },
+ {
+  "id": "exe:ab5ac",
+  "fp": "e371d50b8c",
+  "en": "AbalaBurn "
+ },
+ {
+  "id": "exe:ab5bc",
+  "fp": "99d6071cf5",
+  "en": " LV"
+ },
+ {
+  "id": "exe:ab5c8",
+  "fp": "2fac43e3f1",
+  "en": " Stage"
+ },
+ {
+  "id": "exe:ab5d4",
+  "fp": "a8f48fbd0f",
+  "en": " "
+ },
+ {
+  "id": "exe:ab720",
+  "fp": "b23d920169"
+ },
+ {
+  "id": "exe:ab778",
+  "fp": "1dc0401e63"
+ },
+ {
+  "id": "exe:ab7f0",
+  "fp": "c7abcb10c9",
+  "en": "Altar of Steel  <Mithril Mine>"
+ },
+ {
+  "id": "exe:ab80c",
+  "fp": "de50acc87f",
+  "en": "Altar of Time  <Mt. Clome>"
+ },
+ {
+  "id": "exe:ab82c",
+  "fp": "7a3dcaea4d",
+  "en": "Altar of Wind  <Selgeo Island>"
+ },
+ {
+  "id": "exe:ab848",
+  "fp": "4bbf61cde1",
+  "en": "Altar of Earth  <Gunrock Plain>"
+ },
+ {
+  "id": "exe:ab868",
+  "fp": "9b49b1f4e3",
+  "en": "Altar of Thunder  <Holy Valley>"
+ },
+ {
+  "id": "exe:ab880",
+  "fp": "109bb514b5",
+  "en": "Altar of Green  <Mislead Forest>"
+ },
+ {
+  "id": "exe:ab89c",
+  "fp": "9bdf429805",
+  "en": "Altar of Water  <Adina Island>"
+ },
+ {
+  "id": "exe:ab8bc",
+  "fp": "eae70d99cc",
+  "en": "Altar of Fire  <Heat Desert>"
+ },
+ {
+  "id": "exe:ab8d8",
+  "fp": "0199d2fb8b",
+  "en": "Dark"
+ },
+ {
+  "id": "exe:ab8e0",
+  "fp": "ba8c67df93",
+  "en": "Dragon"
+ },
+ {
+  "id": "exe:ab8ec",
+  "fp": "418d89fb95",
+  "en": "Flame"
+ },
+ {
+  "id": "exe:ab8f4",
+  "fp": "7ad3c920a2",
+  "en": "Justice"
+ },
+ {
+  "id": "exe:ab8fc",
+  "fp": "a6aadeac52",
+  "en": "Light"
+ },
+ {
+  "id": "exe:ab904",
+  "fp": "39bf6f44ed",
+  "en": "Got the %s Medal!"
+ },
+ {
+  "id": "exe:ab91c",
+  "fp": "5edbb5dbbe",
+  "en": "Save your data?"
+ },
+ {
+  "id": "exe:ab938",
+  "fp": "c92b4cda8b",
+  "en": "Yes"
+ },
+ {
+  "id": "exe:ab940",
+  "fp": "f901585367",
+  "en": "No"
+ },
+ {
+  "id": "exe:abcf8",
+  "fp": "9fc130cbe5",
+  "en": "Flare Bird"
+ },
+ {
+  "id": "exe:abd08",
+  "fp": "ff1f9afabf",
+  "en": "Fire Wave Bomb"
+ },
+ {
+  "id": "exe:abd20",
+  "fp": "dbd9acf51e",
+  "en": "Fireball Shot"
+ },
+ {
+  "id": "exe:abd3c",
+  "fp": "d4423611df",
+  "en": "Water Drive"
+ },
+ {
+  "id": "exe:abd50",
+  "fp": "fa1fa58fdd",
+  "en": "Cold Ray"
+ },
+ {
+  "id": "exe:abd60",
+  "fp": "e52fd2d6bf",
+  "en": "Water Dragon"
+ },
+ {
+  "id": "exe:abd74",
+  "fp": "b8b9c6c513",
+  "en": "Rushing Beat"
+ },
+ {
+  "id": "exe:abd88",
+  "fp": "0227dd4f5b",
+  "en": "Rolling Wheel"
+ },
+ {
+  "id": "exe:abd9c",
+  "fp": "2a48bc5c58",
+  "en": "Sonic Cutter"
+ },
+ {
+  "id": "exe:abdb0",
+  "fp": "2def3f8988",
+  "en": "Thunderball Shot"
+ },
+ {
+  "id": "exe:abdc8",
+  "fp": "3a0fefbcd6",
+  "en": "Thunderball"
+ },
+ {
+  "id": "exe:abdd8",
+  "fp": "d20b12cf5a",
+  "en": "Air Discharge"
+ },
+ {
+  "id": "exe:abdec",
+  "fp": "765d6ac0e1",
+  "en": "Earth's Wrath"
+ },
+ {
+  "id": "exe:abdf8",
+  "fp": "d55655a8f7",
+  "en": "Big Crash"
+ },
+ {
+  "id": "exe:abe00",
+  "fp": "d95bb80b95",
+  "en": "Rock Throw"
+ },
+ {
+  "id": "exe:abe08",
+  "fp": "addebfe922",
+  "en": "Thump 'n' Bump"
+ },
+ {
+  "id": "exe:abe1c",
+  "fp": "e090cd4a0a",
+  "en": "Whoosh God"
+ },
+ {
+  "id": "exe:abe2c",
+  "fp": "a31a5524fc",
+  "en": "Whoosh Hurricane"
+ },
+ {
+  "id": "exe:abe40",
+  "fp": "5cc3385bb0",
+  "en": "Dimension Cutter"
+ },
+ {
+  "id": "exe:abe58",
+  "fp": "f450b7d5f4",
+  "en": "Black Fire"
+ },
+ {
+  "id": "exe:abe6c",
+  "fp": "45167236a7",
+  "en": "Black Hole Beam"
+ },
+ {
+  "id": "exe:abe84",
+  "fp": "ca16953cbc",
+  "en": "Hyper Wave Cannon"
+ },
+ {
+  "id": "exe:abe90",
+  "fp": "0a97acd174",
+  "en": "Medals"
+ },
+ {
+  "id": "exe:abe98",
+  "fp": "bbe74a0d40",
+  "en": "Story Items"
+ },
+ {
+  "id": "exe:abeac",
+  "fp": "2caf8f2030",
+  "en": "Equipment"
+ },
+ {
+  "id": "exe:abebc",
+  "fp": "001bb77928",
+  "en": "Level"
+ },
+ {
+  "id": "exe:abec4",
+  "fp": "2557c10787",
+  "en": "Defense"
+ },
+ {
+  "id": "exe:abecc",
+  "fp": "9a739409a2",
+  "en": "Right Leg Attack"
+ },
+ {
+  "id": "exe:abedc",
+  "fp": "b2eeec00db",
+  "en": "Left Leg Attack"
+ },
+ {
+  "id": "exe:abeec",
+  "fp": "537da8c6d8",
+  "en": "Right Arm Attack"
+ },
+ {
+  "id": "exe:abefc",
+  "fp": "0196482fc9",
+  "en": "Left Arm Attack"
+ },
+ {
+  "id": "exe:abf0c",
+  "fp": "a3a599bfb4",
+  "en": "Max Life"
+ },
+ {
+  "id": "exe:abf18",
+  "fp": "9e24b7cf6d",
+  "en": "Closes this screen."
+ },
+ {
+  "id": "exe:abf30",
+  "fp": "04e553016b",
+  "en": "Yes, the man I love."
+ },
+ {
+  "id": "exe:abf48",
+  "fp": "7a5f2e9815",
+  "en": "And then I want to see Nate."
+ },
+ {
+  "id": "exe:abf64",
+  "fp": "8c46be243b",
+  "en": "the human I was. ...Surely."
+ },
+ {
+  "id": "exe:abf80",
+  "fp": "7abdc4088c",
+  "en": "he can turn me back into"
+ },
+ {
+  "id": "exe:abf98",
+  "fp": "fd1cfe796e",
+  "en": "...then surely..."
+ },
+ {
+  "id": "exe:abfac",
+  "fp": "656d0008fe",
+  "en": "If it's Lemuria, the legend,"
+ },
+ {
+  "id": "exe:abfcc",
+  "fp": "97918ff230",
+  "en": "I'm not some robot."
+ },
+ {
+  "id": "exe:abfe8",
+  "fp": "b7d2456994",
+  "en": "That's right. I'm not Aquila."
+ },
+ {
+  "id": "exe:ac000",
+  "fp": "7f1c947410",
+  "en": "I am human. I am Yura."
+ },
+ {
+  "id": "exe:ac018",
+  "fp": "2560493ee6",
+  "en": "Spirit Machina project."
+ },
+ {
+  "id": "exe:ac038",
+  "fp": "8b33c3ba64",
+  "en": "built in the Ishtar army's"
+ },
+ {
+  "id": "exe:ac054",
+  "fp": "ebb37c7437",
+  "en": "the 34th prototype combat robot"
+ },
+ {
+  "id": "exe:ac070",
+  "fp": "21425552ac",
+  "en": "Aquila is the name they gave"
+ },
+ {
+  "id": "exe:ac08c",
+  "fp": "ca5514dd53",
+  "en": "No. I am Yura."
+ },
+ {
+  "id": "exe:ac0a0",
+  "fp": "126ab1257d",
+  "en": "AQUILA..."
+ },
+ {
+  "id": "exe:ac0b8",
+  "fp": "e81c897e9c",
+  "en": "I... am... ES3400..."
+ },
+ {
+  "id": "exe:ac0d4",
+  "fp": "db5a07b815",
+  "en": "other than who I am now..."
+ },
+ {
+  "id": "exe:ac0ec",
+  "fp": "ebde9e381a",
+  "en": "I feel I could become someone"
+ },
+ {
+  "id": "exe:ac108",
+  "fp": "19644fe2d1",
+  "en": "If I could find that out..."
+ },
+ {
+  "id": "exe:ac124",
+  "fp": "a06e53caef",
+  "en": "...If only... if only..."
+ },
+ {
+  "id": "exe:ac138",
+  "fp": "72137eb566",
+  "en": "am I?"
+ },
+ {
+  "id": "exe:ac144",
+  "fp": "d20a894d7c",
+  "en": "I want to know. Who, or what,"
+ },
+ {
+  "id": "exe:ac160",
+  "fp": "988ed5b415",
+  "en": "but the truth is uncertain."
+ },
+ {
+  "id": "exe:ac178",
+  "fp": "b495cc144a",
+  "en": "I have little doubt of that,"
+ },
+ {
+  "id": "exe:ac190",
+  "fp": "648bdf0534",
+  "en": "where the time clan lives."
+ },
+ {
+  "id": "exe:ac1ac",
+  "fp": "3d0d943d86",
+  "en": "I was born on Mt. Clome,"
+ },
+ {
+  "id": "exe:ac1c8",
+  "fp": "0618262820",
+  "en": "time, so I can only infer that"
+ },
+ {
+  "id": "exe:ac1dc",
+  "fp": "07711841aa",
+  "en": "I have a pact with the spirit of"
+ },
+ {
+  "id": "exe:ac1f8",
+  "fp": "fab770a4b4",
+  "en": "before the army."
+ },
+ {
+  "id": "exe:ac200",
+  "fp": "80cbbdd8c4",
+  "en": "I have no memory of my life"
+ },
+ {
+  "id": "exe:ac21c",
+  "fp": "e48d28cc21",
+  "en": "Ishtar's 3rd Special Intel Platoon."
+ },
+ {
+  "id": "exe:ac23c",
+  "fp": "9647913ad8",
+  "en": "I am Lieutenant Nate, head of"
+ },
+ {
+  "id": "exe:ac258",
+  "fp": "61ffd2d2c1",
+  "en": "I can't waaait."
+ },
+ {
+  "id": "exe:ac26c",
+  "fp": "f733d0b25e",
+  "en": "After this, I get full mastery!"
+ },
+ {
+  "id": "exe:ac288",
+  "fp": "3ebb0cdb9b",
+  "en": "the eight treasures."
+ },
+ {
+  "id": "exe:ac298",
+  "fp": "fe5c3f6599",
+  "en": "Master told me to go find"
+ },
+ {
+  "id": "exe:ac2b4",
+  "fp": "6a645be9a1",
+  "en": "I'm a wind spirit user."
+ },
+ {
+  "id": "exe:ac2c4",
+  "fp": "1dabcf356d",
+  "en": "I'm Pooly! I'm thirteen."
+ },
+ {
+  "id": "exe:ac2e0",
+  "fp": "d081851bd2",
+  "en": "Right, Pop...?"
+ },
+ {
+  "id": "exe:ac2f4",
+  "fp": "7957538f5a",
+  "en": "That's when we crack the legend."
+ },
+ {
+  "id": "exe:ac310",
+  "fp": "3829f496e0",
+  "en": "Soon. Real soon now."
+ },
+ {
+  "id": "exe:ac32c",
+  "fp": "fb29c8c613",
+  "en": "of Lemuria."
+ },
+ {
+  "id": "exe:ac338",
+  "fp": "de5725f8e4",
+  "en": "researching the legend"
+ },
+ {
+  "id": "exe:ac354",
+  "fp": "dadb28dcb4",
+  "en": "I'm carrying on for my dead pop,"
+ },
+ {
+  "id": "exe:ac370",
+  "fp": "a7eed5b307",
+  "en": "I ain't no old man, got it!?"
+ },
+ {
+  "id": "exe:ac388",
+  "fp": "5561d85610",
+  "en": "The name's Bian. I'm eighteen!"
+ },
+ {
+  "id": "exe:ac3a8",
+  "fp": "70d67fc126",
+  "en": "beat him black and blue!"
+ },
+ {
+  "id": "exe:ac3c0",
+  "fp": "186756e3c6",
+  "en": "When I find him, I'm going to"
+ },
+ {
+  "id": "exe:ac3dc",
+  "fp": "b2f8f19904",
+  "en": "kidnapped my sister Mary."
+ },
+ {
+  "id": "exe:ac3ec",
+  "fp": "17a631cb0f",
+  "en": "I'm after the creep who"
+ },
+ {
+  "id": "exe:ac408",
+  "fp": "c2033523f8",
+  "en": "and I'm a lightning user."
+ },
+ {
+  "id": "exe:ac414",
+  "fp": "4fc958fbd0",
+  "en": "My name is Rose. I'm seventeen,"
+ },
+ {
+  "id": "exe:ac430",
+  "fp": "74d57582f2",
+  "en": "...Mom..."
+ },
+ {
+  "id": "exe:ac440",
+  "fp": "2f3f9ac32e",
+  "en": "Just hang on a little longer,"
+ },
+ {
+  "id": "exe:ac460",
+  "fp": "40953eda1f",
+  "en": "so I'm gathering the keys."
+ },
+ {
+  "id": "exe:ac478",
+  "fp": "f25e0145d1",
+  "en": "cure my mom's illness,"
+ },
+ {
+  "id": "exe:ac498",
+  "fp": "a141d52680",
+  "en": "I thought maybe Lemuria could"
+ },
+ {
+  "id": "exe:ac4b4",
+  "fp": "119d1061f2",
+  "en": "and a wood spirit user."
+ },
+ {
+  "id": "exe:ac4c8",
+  "fp": "5f2cef6ac9",
+  "en": "I'm Kleude. I'm seventeen,"
+ },
+ {
+  "id": "exe:ac4e0",
+  "fp": "73560f4f68",
+  "en": "Not laugh, and not get angry..."
+ },
+ {
+  "id": "exe:ac4f8",
+  "fp": "a528186872",
+  "en": "So I mustn't. I can't do it."
+ },
+ {
+  "id": "exe:ac518",
+  "fp": "450769e782",
+  "en": "I'll be left all alone."
+ },
+ {
+  "id": "exe:ac534",
+  "fp": "dd244b20fd",
+  "en": "everyone unhappy, and then"
+ },
+ {
+  "id": "exe:ac54c",
+  "fp": "f159eee284",
+  "en": "I'll hurt everyone, and make"
+ },
+ {
+  "id": "exe:ac568",
+  "fp": "0d0d3ece03",
+  "en": "becomes unhappy."
+ },
+ {
+  "id": "exe:ac570",
+  "fp": "6f23b64bfe",
+  "en": "Because if I do, everyone"
+ },
+ {
+  "id": "exe:ac58c",
+  "fp": "2797e8a77b",
+  "en": "get angry, either."
+ },
+ {
+  "id": "exe:ac59c",
+  "fp": "6936e80379",
+  "en": "I can't laugh, and I can't"
+ },
+ {
+  "id": "exe:ac5b8",
+  "fp": "020cb0e921",
+  "en": "I just came of age. I'm fourteen."
+ },
+ {
+  "id": "exe:ac5d4",
+  "fp": "da2a4f872c",
+  "en": "I'm Ariel, a water spirit user."
+ },
+ {
+  "id": "exe:ac5f4",
+  "fp": "790e3dc12e",
+  "en": "I'm sure. That's what I believe."
+ },
+ {
+  "id": "exe:ac614",
+  "fp": "4069f0f38f",
+  "en": "back to life. Lemuria can do it,"
+ },
+ {
+  "id": "exe:ac630",
+  "fp": "fa0e63b72f",
+  "en": "Mom and all the villagers"
+ },
+ {
+  "id": "exe:ac64c",
+  "fp": "2d768c8d89",
+  "en": "I'm on a journey to bring Dad,"
+ },
+ {
+  "id": "exe:ac668",
+  "fp": "c211bee77f",
+  "en": "from Felm, the village of fire."
+ },
+ {
+  "id": "exe:ac684",
+  "fp": "1686a858d3",
+  "en": "My name's Blood. I'm fifteen,"
+ },
+ {
+  "id": "exe:ac6a0",
+  "fp": "a7fb69d658",
+  "en": "Attack 10 x3"
+ },
+ {
+  "id": "exe:ac6b0",
+  "fp": "ecc810f5ee",
+  "en": "Triple Missile"
+ },
+ {
+  "id": "exe:ac6c4",
+  "fp": "1e4a9cf987",
+  "en": "Attack 10 x2"
+ },
+ {
+  "id": "exe:ac6d4",
+  "fp": "c2981c80f2",
+  "en": "Twin Missile"
+ },
+ {
+  "id": "exe:ac6e4",
+  "fp": "d787c81a2f",
+  "en": "Attack 10"
+ },
+ {
+  "id": "exe:ac6f0",
+  "fp": "8a7227af9e",
+  "en": "Missile"
+ },
+ {
+  "id": "exe:ac6fc",
+  "fp": "6ebee8c1b6",
+  "en": "Heavy Arm"
+ },
+ {
+  "id": "exe:ac70c",
+  "fp": "4bed38170b",
+  "en": "Power Arm"
+ },
+ {
+  "id": "exe:ac71c",
+  "fp": "cfbccae3ba",
+  "en": "Attack 50"
+ },
+ {
+  "id": "exe:ac728",
+  "fp": "a78b675b3d",
+  "en": "Death Elementaler"
+ },
+ {
+  "id": "exe:ac73c",
+  "fp": "044fcc71eb",
+  "en": "Attack 40"
+ },
+ {
+  "id": "exe:ac748",
+  "fp": "7b11e4202f",
+  "en": "Hyper Cannon"
+ },
+ {
+  "id": "exe:ac75c",
+  "fp": "d798bc4321",
+  "en": "Attack 30"
+ },
+ {
+  "id": "exe:ac768",
+  "fp": "dcaeae41f1",
+  "en": "Super Cannon"
+ },
+ {
+  "id": "exe:ac77c",
+  "fp": "6a8645fdd8",
+  "en": "Splint Chain of Time"
+ },
+ {
+  "id": "exe:ac794",
+  "fp": "9ff349f846",
+  "en": "Iron Splint Chain"
+ },
+ {
+  "id": "exe:ac7ac",
+  "fp": "23e2630c87",
+  "en": "Splint Chain"
+ },
+ {
+  "id": "exe:ac7c0",
+  "fp": "cc78f8a175",
+  "en": "Shining Defender"
+ },
+ {
+  "id": "exe:ac7dc",
+  "fp": "830351e96d",
+  "en": "Moonlight Defender"
+ },
+ {
+  "id": "exe:ac7f8",
+  "fp": "c8af8b6bee",
+  "en": "Custom Defender"
+ },
+ {
+  "id": "exe:ac810",
+  "fp": "11e58bc3b3",
+  "en": "Economy Defender"
+ },
+ {
+  "id": "exe:ac82c",
+  "fp": "a6504d276c",
+  "en": "I really love them!"
+ },
+ {
+  "id": "exe:ac848",
+  "fp": "b5b2fe8793",
+  "en": "But..."
+ },
+ {
+  "id": "exe:ac850",
+  "fp": "1497ac970a",
+  "en": "No effect."
+ },
+ {
+  "id": "exe:ac85c",
+  "fp": "88f9292398",
+  "en": "Wings of Icarus"
+ },
+ {
+  "id": "exe:ac86c",
+  "fp": "0305942d93",
+  "en": "Wind Spirit's Cloth"
+ },
+ {
+  "id": "exe:ac880",
+  "fp": "d1e503628e",
+  "en": "Hemp Gi"
+ },
+ {
+  "id": "exe:ac88c",
+  "fp": "8aa06f3ae3",
+  "en": "Both Legs Attack +20"
+ },
+ {
+  "id": "exe:ac8a0",
+  "fp": "9dd4b9ab80",
+  "en": "Gale Boots"
+ },
+ {
+  "id": "exe:ac8b0",
+  "fp": "8965e93ff7",
+  "en": "Whirlwind Boots"
+ },
+ {
+  "id": "exe:ac8c0",
+  "fp": "c8d89a1fb1",
+  "en": "Swift Wind Shoes"
+ },
+ {
+  "id": "exe:ac8cc",
+  "fp": "c6c2e039e5",
+  "en": "Hemp Foot Wraps"
+ },
+ {
+  "id": "exe:ac8d8",
+  "fp": "c4c850422a",
+  "en": "Both Arms Attack +30"
+ },
+ {
+  "id": "exe:ac8ec",
+  "fp": "41c42b9a9b",
+  "en": "Shining Fist"
+ },
+ {
+  "id": "exe:ac904",
+  "fp": "4bb90eae5a",
+  "en": "Both Arms Attack +25"
+ },
+ {
+  "id": "exe:ac918",
+  "fp": "3f6dbaec09",
+  "en": "Soul Fist"
+ },
+ {
+  "id": "exe:ac928",
+  "fp": "220f2b8cd9",
+  "en": "Both Arms Attack +20"
+ },
+ {
+  "id": "exe:ac93c",
+  "fp": "38d4f16beb",
+  "en": "Hammer Knuckles"
+ },
+ {
+  "id": "exe:ac950",
+  "fp": "33fe7d558b",
+  "en": "Iron Knuckles"
+ },
+ {
+  "id": "exe:ac964",
+  "fp": "c5b9593669",
+  "en": "Hand Guards"
+ },
+ {
+  "id": "exe:ac974",
+  "fp": "0b6a51c7f6",
+  "en": "Pop's Gloves"
+ },
+ {
+  "id": "exe:ac984",
+  "fp": "d2f8e54816",
+  "en": "6 Thunder Orbs"
+ },
+ {
+  "id": "exe:ac990",
+  "fp": "2af4ff0574",
+  "en": "5 Thunder Orbs"
+ },
+ {
+  "id": "exe:ac99c",
+  "fp": "dee839e3ad",
+  "en": "4 Thunder Orbs"
+ },
+ {
+  "id": "exe:ac9a8",
+  "fp": "aaf8648be8",
+  "en": "3 Thunder Orbs"
+ },
+ {
+  "id": "exe:ac9b4",
+  "fp": "8adf246f8f",
+  "en": "2 Thunder Orbs"
+ },
+ {
+  "id": "exe:ac9c0",
+  "fp": "39ec6de146",
+  "en": "Attack +5 per Thunder Orb"
+ },
+ {
+  "id": "exe:ac9dc",
+  "fp": "1c462662f5",
+  "en": "1 Thunder Orb"
+ },
+ {
+  "id": "exe:ac9e8",
+  "fp": "a43f4bc190",
+  "en": "Tail Attack +20"
+ },
+ {
+  "id": "exe:ac9fc",
+  "fp": "f00583a377",
+  "en": "Defense +20"
+ },
+ {
+  "id": "exe:aca0c",
+  "fp": "a376080710",
+  "en": "Green Spirit's Ward"
+ },
+ {
+  "id": "exe:aca1c",
+  "fp": "6572c4b698",
+  "en": "Tail Attack +15"
+ },
+ {
+  "id": "exe:aca30",
+  "fp": "1ecf9344b0",
+  "en": "Defense +15"
+ },
+ {
+  "id": "exe:aca40",
+  "fp": "ff914323ad",
+  "en": "Tail Armor"
+ },
+ {
+  "id": "exe:aca50",
+  "fp": "22a4c663ee",
+  "en": "Tail Attack +10"
+ },
+ {
+  "id": "exe:aca64",
+  "fp": "ab87c350b3",
+  "en": "Tail Band"
+ },
+ {
+  "id": "exe:aca74",
+  "fp": "ac31c7b684",
+  "en": "Tail Attack +5"
+ },
+ {
+  "id": "exe:aca88",
+  "fp": "c407d29295",
+  "en": "Octagram Guardian's Crest"
+ },
+ {
+  "id": "exe:aca98",
+  "fp": "69bb2b5aa6",
+  "en": "Tiger Fangs"
+ },
+ {
+  "id": "exe:acaac",
+  "fp": "14d64c1c0b",
+  "en": "Iron Fangs"
+ },
+ {
+  "id": "exe:acac0",
+  "fp": "e652570ba6",
+  "en": "Sharpened Claws"
+ },
+ {
+  "id": "exe:acad0",
+  "fp": "50c28d4736",
+  "en": "Spirit King's Ward"
+ },
+ {
+  "id": "exe:acae0",
+  "fp": "1a3a7985a7",
+  "en": "Farion Ornament"
+ },
+ {
+  "id": "exe:acaf8",
+  "fp": "975ac02ed2",
+  "en": "Extra attack, power 20"
+ },
+ {
+  "id": "exe:acb0c",
+  "fp": "ac10c545d2",
+  "en": "Blue Crystal"
+ },
+ {
+  "id": "exe:acb14",
+  "fp": "9d3fcbe3e6",
+  "en": "Extra attack, power 15"
+ },
+ {
+  "id": "exe:acb28",
+  "fp": "d7f964fc4a",
+  "en": "Red Crystal"
+ },
+ {
+  "id": "exe:acb30",
+  "fp": "3f77df2781",
+  "en": "Extra attack, power 10"
+ },
+ {
+  "id": "exe:acb44",
+  "fp": "ae62939105",
+  "en": "Purple Crystal"
+ },
+ {
+  "id": "exe:acb4c",
+  "fp": "b9b51b9a42",
+  "en": "Extra attack, power 5"
+ },
+ {
+  "id": "exe:acb60",
+  "fp": "084373c9f6",
+  "en": "Green Crystal"
+ },
+ {
+  "id": "exe:acb68",
+  "fp": "0fa25c77e3",
+  "en": "Defense +10"
+ },
+ {
+  "id": "exe:acb78",
+  "fp": "8ef9c6b5e8",
+  "en": "Fire Spirit's Ward"
+ },
+ {
+  "id": "exe:acb88",
+  "fp": "d5c0150d7a",
+  "en": "Defense +5"
+ },
+ {
+  "id": "exe:acb94",
+  "fp": "9c0597deff",
+  "en": "Shoulder Armor"
+ },
+ {
+  "id": "exe:acba8",
+  "fp": "feb1ccf04f",
+  "en": "Both Legs Attack +15"
+ },
+ {
+  "id": "exe:acbbc",
+  "fp": "850848c582",
+  "en": "Blaze Boots"
+ },
+ {
+  "id": "exe:acbcc",
+  "fp": "5260c4f332",
+  "en": "Both Legs Attack +10"
+ },
+ {
+  "id": "exe:acbe0",
+  "fp": "878bdf2e03",
+  "en": "Flame Boots"
+ },
+ {
+  "id": "exe:acbec",
+  "fp": "e42192d88a",
+  "en": "Both Legs Attack +5"
+ },
+ {
+  "id": "exe:acbfc",
+  "fp": "fa1474f25f",
+  "en": "Felm Boots"
+ },
+ {
+  "id": "exe:acc10",
+  "fp": "03f7677a48",
+  "en": "Both Arms Attack +15"
+ },
+ {
+  "id": "exe:acc24",
+  "fp": "2191289c93",
+  "en": "Blaze Gloves"
+ },
+ {
+  "id": "exe:acc34",
+  "fp": "62977a55df",
+  "en": "Both Arms Attack +10"
+ },
+ {
+  "id": "exe:acc48",
+  "fp": "aa32675bef",
+  "en": "Flame Gloves"
+ },
+ {
+  "id": "exe:acc58",
+  "fp": "6fbe7e45f7",
+  "en": "Both Arms Attack +5"
+ },
+ {
+  "id": "exe:acc68",
+  "fp": "48e5d801ae",
+  "en": "Felm Gloves"
+ },
+ {
+  "id": "exe:acc7c",
+  "fp": "056d861891",
+  "en": "You're filthy rich!!!"
+ },
+ {
+  "id": "exe:acc94",
+  "fp": "2599a383ad",
+  "en": "Gold Bar"
+ },
+ {
+  "id": "exe:acc9c",
+  "fp": "9824c191d9",
+  "en": "Golden Key"
+ },
+ {
+  "id": "exe:acca8",
+  "fp": "974ed6c75f",
+  "en": "Magic Key"
+ },
+ {
+  "id": "exe:accb4",
+  "fp": "d785f526c8",
+  "en": "It makes your body lighter!!!"
+ },
+ {
+  "id": "exe:acccc",
+  "fp": "7752acf0b6",
+  "en": "Floorwalk Cloak"
+ },
+ {
+  "id": "exe:accdc",
+  "fp": "105bebd414",
+  "en": "Bronze Key"
+ },
+ {
+  "id": "exe:acce8",
+  "fp": "74b45f94d2",
+  "en": "Blows even big rocks to bits!"
+ },
+ {
+  "id": "exe:acd08",
+  "fp": "842c7cd1cf",
+  "en": "Bomb"
+ },
+ {
+  "id": "exe:acd10",
+  "fp": "48f540bca1",
+  "en": "Wooden Key"
+ },
+ {
+  "id": "exe:acd1c",
+  "fp": "58978a5af0",
+  "en": "Take her to the healing spring!"
+ },
+ {
+  "id": "exe:acd38",
+  "fp": "c043045e6d",
+  "en": "Spring Fairy"
+ },
+ {
+  "id": "exe:acd44",
+  "fp": "e3af70ada7",
+  "en": "Forest Key"
+ },
+ {
+  "id": "exe:acd50",
+  "fp": "ecac808725",
+  "en": "Ship Key"
+ },
+ {
+  "id": "exe:acd5c",
+  "fp": "0de81f90f1",
+  "en": "You can even walk on lava!"
+ },
+ {
+  "id": "exe:acd74",
+  "fp": "65111e604e",
+  "en": "Lava Boots"
+ },
+ {
+  "id": "exe:acd80",
+  "fp": "43c3f26376",
+  "en": "Gold Key"
+ },
+ {
+  "id": "exe:acd8c",
+  "fp": "439c9a7f5f",
+  "en": "Desert Key"
+ },
+ {
+  "id": "exe:acd98",
+  "fp": "9074017adc",
+  "en": "Lava Key"
+ },
+ {
+  "id": "exe:acda4",
+  "fp": "095eed4779",
+  "en": "But you can only carry one."
+ },
+ {
+  "id": "exe:acdc0",
+  "fp": "2f4f85475d",
+  "en": "fully restores you. Handy!"
+ },
+ {
+  "id": "exe:acdd8",
+  "fp": "c86baf9712",
+  "en": "When your health hits 0, it"
+ },
+ {
+  "id": "exe:acdf4",
+  "fp": "906718dc97",
+  "en": "Ring of Revival"
+ },
+ {
+  "id": "exe:ace00",
+  "fp": "d7e3262eeb",
+  "en": "Nothing."
+ },
+ {
+  "id": "exe:ace10",
+  "fp": "0b4d4b1e4d",
+  "en": "you can use Dark Baal!"
+ },
+ {
+  "id": "exe:ace24",
+  "fp": "7cb54b68fa",
+  "en": "Something about it is nasty."
+ },
+ {
+  "id": "exe:ace40",
+  "fp": "2988f8b048",
+  "en": "Dark Medal"
+ },
+ {
+  "id": "exe:ace4c",
+  "fp": "c8916611c2",
+  "en": "you can use Light Baal!"
+ },
+ {
+  "id": "exe:ace60",
+  "fp": "cdd90f3e74",
+  "en": "It's a dazzling medal."
+ },
+ {
+  "id": "exe:ace74",
+  "fp": "e00860ccaf",
+  "en": "Light Medal"
+ },
+ {
+  "id": "exe:ace80",
+  "fp": "12a2d21be9",
+  "en": "you can use Avis!"
+ },
+ {
+  "id": "exe:ace94",
+  "fp": "7200399806",
+  "en": "You sense something evil in it."
+ },
+ {
+  "id": "exe:aceac",
+  "fp": "3719de3193",
+  "en": "Dragon Medal"
+ },
+ {
+  "id": "exe:acebc",
+  "fp": "ee1ff9c50a",
+  "en": "you can use Leon!"
+ },
+ {
+  "id": "exe:aced0",
+  "fp": "4299e42682",
+  "en": "It's hot to the touch."
+ },
+ {
+  "id": "exe:acee0",
+  "fp": "4b3c15c30a",
+  "en": "Flame Medal"
+ },
+ {
+  "id": "exe:aceec",
+  "fp": "5b008e53a9",
+  "en": "you can use Lemuria!"
+ },
+ {
+  "id": "exe:acf00",
+  "fp": "d09be4a0d8",
+  "en": "In Arcade Mode,"
+ },
+ {
+  "id": "exe:acf14",
+  "fp": "ba4fd95c8b",
+  "en": "That's what it seems to say."
+ },
+ {
+  "id": "exe:acf2c",
+  "fp": "2529c0e7e8",
+  "en": "\"Be resolute. Fight for justice.\""
+ },
+ {
+  "id": "exe:acf48",
+  "fp": "ad879a457c",
+  "en": "Justice Medal"
+ },
+ {
+  "id": "exe:acf58",
+  "fp": "729e4e40ff",
+  "en": "something... like this..."
+ },
+ {
+  "id": "exe:acf70",
+  "fp": "4b476b8dcb",
+  "en": "I don't... want to use..."
+ },
+ {
+  "id": "exe:acf8c",
+  "fp": "a9a6324e8a",
+  "en": "When your life gauge flashes:"
+ },
+ {
+  "id": "exe:acfa0",
+  "fp": "a35054c5ec",
+  "en": "of the Spirit Machina."
+ },
+ {
+  "id": "exe:acfa8",
+  "fp": "f6b5ca930c",
+  "en": "For now, I must think only"
+ },
+ {
+  "id": "exe:acfc4",
+  "fp": "219de942f7",
+  "en": "No. I'm on a mission."
+ },
+ {
+  "id": "exe:acfdc",
+  "fp": "bc9932e0b4",
+  "en": "I wonder if Yura is well."
+ },
+ {
+  "id": "exe:acff8",
+  "fp": "c05efa2d80",
+  "en": "my memories...?"
+ },
+ {
+  "id": "exe:ad014",
+  "fp": "878470e980",
+  "en": "Why did I end up losing"
+ },
+ {
+  "id": "exe:ad030",
+  "fp": "df9440f5a7",
+  "en": "This, too, is an art of time..."
+ },
+ {
+  "id": "exe:ad048",
+  "fp": "35f56f3337",
+  "en": "I don't remember it, but..."
+ },
+ {
+  "id": "exe:ad060",
+  "fp": "29a14e8bb4",
+  "en": "the time village. Most likely..."
+ },
+ {
+  "id": "exe:ad078",
+  "fp": "591941678b",
+  "en": "Then I must have been born in"
+ },
+ {
+  "id": "exe:ad094",
+  "fp": "e1105695d2",
+  "en": "This is an art of the time clan."
+ },
+ {
+  "id": "exe:ad0b0",
+  "fp": "4cc429ccb3",
+  "en": "Awesome, huh!?"
+ },
+ {
+  "id": "exe:ad0c0",
+  "fp": "b978ffd9c7",
+  "en": "I made this move up myself!"
+ },
+ {
+  "id": "exe:ad0dc",
+  "fp": "34dc133f04",
+  "en": "Guard + High Punch"
+ },
+ {
+  "id": "exe:ad0f0",
+  "fp": "db51f8c9a7",
+  "en": "lots more stuff."
+ },
+ {
+  "id": "exe:ad0fc",
+  "fp": "f5217987ea",
+  "en": "I wish Master would teach me"
+ },
+ {
+  "id": "exe:ad118",
+  "fp": "f8c286781c",
+  "en": "Master taught me this one, too."
+ },
+ {
+  "id": "exe:ad134",
+  "fp": "4c996d7d08",
+  "en": "D-pad full circle, High Punch"
+ },
+ {
+  "id": "exe:ad150",
+  "fp": "c7c6c6c65f",
+  "en": "Master taught me this one!"
+ },
+ {
+  "id": "exe:ad168",
+  "fp": "a288224baa",
+  "en": "It's a new cry of the earth!"
+ },
+ {
+  "id": "exe:ad180",
+  "fp": "b20de0159c",
+  "en": "Get a load of my shoulder!"
+ },
+ {
+  "id": "exe:ad19c",
+  "fp": "2dee144b5c",
+  "en": "Eat this, you jerk!"
+ },
+ {
+  "id": "exe:ad1b8",
+  "fp": "1c08354df2",
+  "en": "Just get zapped already!"
+ },
+ {
+  "id": "exe:ad1d0",
+  "fp": "19f99c8c7f",
+  "en": "I said, you'll get a shock!"
+ },
+ {
+  "id": "exe:ad1e4",
+  "fp": "5b8c992bc0",
+  "en": "You'll get a shock!"
+ },
+ {
+  "id": "exe:ad1f8",
+  "fp": "7a737043cf",
+  "en": "High Punch, High Punch"
+ },
+ {
+  "id": "exe:ad210",
+  "fp": "8c81fe6fcc",
+  "en": "There! Can you dodge it?"
+ },
+ {
+  "id": "exe:ad228",
+  "fp": "4bcd31869e",
+  "en": "D-pad left-right, High Punch"
+ },
+ {
+  "id": "exe:ad244",
+  "fp": "6a0a69a244",
+  "en": "Come and dance with me."
+ },
+ {
+  "id": "exe:ad260",
+  "fp": "25c37bb6c2",
+  "en": "You'll get hurt, baby."
+ },
+ {
+  "id": "exe:ad27c",
+  "fp": "ca8192841e",
+  "en": "I'm not too heavy, am I?"
+ },
+ {
+  "id": "exe:ad294",
+  "fp": "da955bfdc6",
+  "en": "D-pad left-right, Low Punch"
+ },
+ {
+  "id": "exe:ad2b0",
+  "fp": "4011d39898",
+  "en": "Water is scary, isn't it?"
+ },
+ {
+  "id": "exe:ad2c4",
+  "fp": "3d89d36ccb",
+  "en": "D-pad up-down, High Punch"
+ },
+ {
+  "id": "exe:ad2e0",
+  "fp": "0797dc4b25",
+  "en": "Yes. Such a good child."
+ },
+ {
+  "id": "exe:ad2f8",
+  "fp": "7611b24bc3",
+  "en": "High Punch"
+ },
+ {
+  "id": "exe:ad304",
+  "fp": "c91306a1bb",
+  "en": "D-pad quarter circle,"
+ },
+ {
+  "id": "exe:ad318",
+  "fp": "d363ffed99",
+  "en": "It burns nice and hot."
+ },
+ {
+  "id": "exe:ad328",
+  "fp": "de0606a6ba",
+  "en": "Low Punch"
+ },
+ {
+  "id": "exe:ad334",
+  "fp": "14f52cb348",
+  "en": "In midair, D-pad quarter circle,"
+ },
+ {
+  "id": "exe:ad350",
+  "fp": "a12fc94a8a",
+  "en": "But Dad isn't around anymore..."
+ },
+ {
+  "id": "exe:ad370",
+  "fp": "f379290be3",
+  "en": "Dad taught me this one, too."
+ },
+ {
+  "id": "exe:ad390",
+  "fp": "9460a17aa6",
+  "en": "D-pad up-down, Low Punch"
+ },
+ {
+  "id": "exe:ad3ac",
+  "fp": "cf489ea6f4",
+  "en": "Dad taught me this one."
+ },
+ {
+  "id": "exe:ad3cc",
+  "fp": "de1b8e37c3",
+  "en": "D-pad quarter circle, Punch"
+ },
+ {
+  "id": "exe:ad558",
+  "fp": "05c0686726",
+  "en": "Save"
+ },
+ {
+  "id": "exe:ad560",
+  "fp": "c83820992b",
+  "en": "Load"
+ },
+ {
+  "id": "exe:ad568",
+  "fp": "c6f75568de",
+  "en": "Yes"
+ },
+ {
+  "id": "exe:ad570",
+  "fp": "f901585367",
+  "en": "No"
+ },
+ {
+  "id": "exe:ad578",
+  "fp": "63f6fa8a01",
+  "en": "Back"
+ },
+ {
+  "id": "exe:ad580",
+  "fp": "c31acc9a1f",
+  "en": "No Memory Card is inserted."
+ },
+ {
+  "id": "exe:ad5a4",
+  "fp": "b09e93b42c",
+  "en": "Please insert a Memory Card into"
+ },
+ {
+  "id": "exe:ad5c4",
+  "fp": "688f7505e9",
+  "en": "Memory Card slot 1."
+ },
+ {
+  "id": "exe:ad5e0",
+  "fp": "9015ec0719",
+  "en": "Memory Card slot 2."
+ },
+ {
+  "id": "exe:ad5fc",
+  "fp": "9330a92d7e",
+  "en": "This Memory Card"
+ },
+ {
+  "id": "exe:ad620",
+  "fp": "7e992b9581",
+  "en": "is not formatted."
+ },
+ {
+  "id": "exe:ad634",
+  "fp": "783ad7b1d9",
+  "en": "Format it?"
+ },
+ {
+  "id": "exe:ad64c",
+  "fp": "993c428bdb",
+  "en": "There are not enough free blocks."
+ },
+ {
+  "id": "exe:ad668",
+  "fp": "4b09af9e13",
+  "en": "This game uses 1 block."
+ },
+ {
+  "id": "exe:ad690",
+  "fp": "1c3577ff1e",
+  "en": "Please insert a Memory Card with"
+ },
+ {
+  "id": "exe:ad6b4",
+  "fp": "e94025386d",
+  "en": "a free block into slot 1,"
+ },
+ {
+  "id": "exe:ad6d8",
+  "fp": "805dedc161",
+  "en": "or delete any data you don't need"
+ },
+ {
+  "id": "exe:ad6fc",
+  "fp": "fa820e5444",
+  "en": "on the Memory Card screen."
+ },
+ {
+  "id": "exe:ad71c",
+  "fp": "721ce24526",
+  "en": "a free block into slot 2,"
+ },
+ {
+  "id": "exe:ad740",
+  "fp": "a4e7a2d0da",
+  "en": "A Memory Card error occurred."
+ },
+ {
+  "id": "exe:ad768",
+  "fp": "5515651d06",
+  "en": "Make sure it is inserted properly,"
+ },
+ {
+  "id": "exe:ad788",
+  "fp": "df61e4c73a",
+  "en": "then try again."
+ },
+ {
+  "id": "exe:ad7a0",
+  "fp": "0cbeeb8db8",
+  "en": "Checking the Memory Card."
+ },
+ {
+  "id": "exe:ad7c8",
+  "fp": "8b51036901",
+  "en": "Saving."
+ },
+ {
+  "id": "exe:ad7dc",
+  "fp": "bea0c7b0c9",
+  "en": "Do not remove the Memory Card."
+ },
+ {
+  "id": "exe:ad804",
+  "fp": "b7a99ccc99",
+  "en": "Loading."
+ },
+ {
+  "id": "exe:ad818",
+  "fp": "effba4c54d",
+  "en": "Save this data?"
+ },
+ {
+  "id": "exe:ad838",
+  "fp": "d3dfb66d7f",
+  "en": "Load this data?"
+ },
+ {
+  "id": "exe:ad858",
+  "fp": "2677c6ae17",
+  "en": "Formatting."
+ },
+ {
+  "id": "exe:ad870",
+  "fp": "58c142ae83",
+  "en": "There is no AbalaBurn data."
+ },
+ {
+  "id": "exe:ad894",
+  "fp": "a123d141ee",
+  "en": "There is no options data."
+ },
+ {
+  "id": "exe:ad8b8",
+  "fp": "6c6141b19a",
+  "en": "There is no player data."
+ },
+ {
+  "id": "exe:ad8dc",
+  "fp": "9b3d483494",
+  "en": "There is no ranking data."
+ },
+ {
+  "id": "exe:ad900",
+  "fp": "e1d183073d",
+  "en": "The data version is different."
+ },
+ {
+  "id": "exe:ad920",
+  "fp": "eb1c9d50b6",
+  "en": "Save complete."
+ },
+ {
+  "id": "exe:ad938",
+  "fp": "016975b145",
+  "en": "Load complete."
+ },
+ {
+  "id": "exe:ad950",
+  "fp": "9a2dc699c1",
+  "en": "Overwrite this data?"
+ },
+ {
+  "id": "exe:ad970",
+  "fp": "7e036f79f7",
+  "en": "Choose the Memory Card slot"
+ },
+ {
+  "id": "exe:ad994",
+  "fp": "e2751dbf53",
+  "en": "that holds the card to use."
+ },
+ {
+  "id": "exe:ad9b4",
+  "fp": "ec9ba1cc30",
+  "en": "Memory Card slot 1"
+ },
+ {
+  "id": "exe:ad9cc",
+  "fp": "571791036a",
+  "en": "Memory Card slot 2"
+ },
+ {
+  "id": "exe:ad9e4",
+  "fp": "f19e991c69",
+  "en": "What will you do with the Memory Card?"
+ },
+ {
+  "id": "exe:ada04",
+  "fp": "da8f296244",
+  "en": "Please choose."
+ },
+ {
+  "id": "exe:ada18",
+  "fp": "523f7a7289",
+  "en": "Choose the data to load."
+ },
+ {
+  "id": "exe:ada3c",
+  "fp": "90e56b19f9",
+  "en": "Player Data"
+ },
+ {
+  "id": "exe:ada50",
+  "fp": "4161c71938",
+  "en": "Ranking Data"
+ },
+ {
+  "id": "exe:ada64",
+  "fp": "5edbb5dbbe",
+  "en": "Save your data?"
+ },
+ {
+  "id": "exe:ada80",
+  "fp": "4228dbd562",
+  "en": "Which player will load?"
+ },
+ {
+  "id": "exe:ada98",
+  "fp": "1484a996a4",
+  "en": "1P"
+ },
+ {
+  "id": "exe:adaa0",
+  "fp": "d7d5737e28",
+  "en": "2P"
+ },
+ {
+  "id": "exe:aee84",
+  "fp": "bb6067096c"
+ },
+ {
+  "id": "exe:aeea0",
+  "fp": "b9ab27b66e"
+ },
+ {
+  "id": "exe:aeef4",
+  "fp": "613705e60b"
+ },
+ {
+  "id": "exe:aeef8",
+  "fp": "2554367144"
+ },
+ {
+  "id": "exe:aef5c",
+  "fp": "47d83d2687"
+ },
+ {
+  "id": "exe:b039c",
+  "fp": "beed2963ca"
+ },
+ {
+  "id": "exe:b0768",
+  "fp": "90a11f2ed3"
+ },
+ {
+  "id": "exe:b0778",
+  "fp": "788b82e581",
+  "en": ""
+ },
+ {
+  "id": "exe:b28c4",
+  "fp": "7a35485ff0",
+  "en": "Your health dropped like crazy!"
+ },
+ {
+  "id": "exe:b28e0",
+  "fp": "0e5e1430e2",
+  "en": "Your health went down!"
+ },
+ {
+  "id": "exe:b28f8",
+  "fp": "975c71a74c",
+  "en": "Your health went down a little!"
+ },
+ {
+  "id": "exe:b2914",
+  "fp": "73abf74034",
+  "en": "The enemies took damage!"
+ },
+ {
+  "id": "exe:b2930",
+  "fp": "400d2b71c6",
+  "en": "All nearby enemies were wiped out!"
+ },
+ {
+  "id": "exe:b2948",
+  "fp": "955f3d0b86",
+  "en": "The enemies' defense went down!"
+ },
+ {
+  "id": "exe:b2964",
+  "fp": "eb743aa8bb",
+  "en": "The enemies' attack went down!"
+ },
+ {
+  "id": "exe:b2980",
+  "fp": "e8e414aa06",
+  "en": "Health fully restored!!!"
+ },
+ {
+  "id": "exe:b2998",
+  "fp": "c20064bffb",
+  "en": "Health restored by 50%!!!"
+ },
+ {
+  "id": "exe:b2f38",
+  "fp": "f94b2ef470",
+  "en": "Got the Death Elementaler!"
+ },
+ {
+  "id": "exe:b2f4c",
+  "fp": "f4f41b31f1",
+  "en": "Got the Heavy Arm!"
+ },
+ {
+  "id": "exe:b2f5c",
+  "fp": "6196cdcaa7",
+  "en": "Got the Triple Missile!"
+ },
+ {
+  "id": "exe:b2f70",
+  "fp": "2f432a04c9",
+  "en": "Got the Twin Missile!"
+ },
+ {
+  "id": "exe:b2f8c",
+  "fp": "fda64c9d1e",
+  "en": "Got the Hyper Cannon!"
+ },
+ {
+  "id": "exe:b2fa0",
+  "fp": "f8508cf442",
+  "en": "Got the Shining Defender!"
+ },
+ {
+  "id": "exe:b2fbc",
+  "fp": "5c5eb7ad63",
+  "en": "Got the Splint Chain of Time!"
+ },
+ {
+  "id": "exe:b2fd4",
+  "fp": "4a2039112e",
+  "en": "Got the Moonlight Defender!"
+ },
+ {
+  "id": "exe:b2ff0",
+  "fp": "c3ee206d04",
+  "en": "Got the Custom Defender!"
+ },
+ {
+  "id": "exe:b3008",
+  "fp": "63a25d9a08",
+  "en": "Got the Iron Splint Chain!"
+ },
+ {
+  "id": "exe:b3020",
+  "fp": "b04ed3e3e1",
+  "en": "Got the Gale Boots!"
+ },
+ {
+  "id": "exe:b3030",
+  "fp": "83dd54e44e",
+  "en": "Got the Wind Spirit's Cloth!"
+ },
+ {
+  "id": "exe:b3044",
+  "fp": "fead90cf3b",
+  "en": "Got the Wings of Icarus!"
+ },
+ {
+  "id": "exe:b3054",
+  "fp": "31e98d5954",
+  "en": "Got the Whirlwind Boots!"
+ },
+ {
+  "id": "exe:b3064",
+  "fp": "54f1e9559f",
+  "en": "Got the Swift Wind Shoes!"
+ },
+ {
+  "id": "exe:b3070",
+  "fp": "3d1eedf1bb",
+  "en": "Got the Shining Fist!"
+ },
+ {
+  "id": "exe:b3088",
+  "fp": "01c9f22725",
+  "en": "Got the Soul Fist!"
+ },
+ {
+  "id": "exe:b30a4",
+  "fp": "33ce6c391a",
+  "en": "Got the Hammer Knuckles!"
+ },
+ {
+  "id": "exe:b30b8",
+  "fp": "2388984b9c",
+  "en": "Got the Iron Knuckles!"
+ },
+ {
+  "id": "exe:b30cc",
+  "fp": "a7bf7f529d",
+  "en": "Got the Hand Guards!"
+ },
+ {
+  "id": "exe:b30e8",
+  "fp": "11d01dc6af",
+  "en": "Got another Thunder Orb!"
+ },
+ {
+  "id": "exe:b30f8",
+  "fp": "26014f450f",
+  "en": "Got a Thunder Orb!"
+ },
+ {
+  "id": "exe:b3100",
+  "fp": "26d30ddefd",
+  "en": "Got the Tiger Fangs!"
+ },
+ {
+  "id": "exe:b3114",
+  "fp": "32c0cc603d",
+  "en": "Got the Green Spirit's Ward!"
+ },
+ {
+  "id": "exe:b3124",
+  "fp": "682256ec70",
+  "en": "Got the Tail Armor!"
+ },
+ {
+  "id": "exe:b3140",
+  "fp": "987c19530b",
+  "en": "Got the Iron Fangs!"
+ },
+ {
+  "id": "exe:b3154",
+  "fp": "451d801d88",
+  "en": "Got the Tail Band!"
+ },
+ {
+  "id": "exe:b3164",
+  "fp": "ba555d1d92",
+  "en": "Got the Blue Crystal!"
+ },
+ {
+  "id": "exe:b316c",
+  "fp": "7023c0a646",
+  "en": "Got the Red Crystal!"
+ },
+ {
+  "id": "exe:b3174",
+  "fp": "962e613fa7",
+  "en": "Got the Purple Crystal!"
+ },
+ {
+  "id": "exe:b317c",
+  "fp": "cce75eab69",
+  "en": "Got the Green Crystal!"
+ },
+ {
+  "id": "exe:b3184",
+  "fp": "02d396cf7c",
+  "en": "Got the Spirit King's Ward!"
+ },
+ {
+  "id": "exe:b3194",
+  "fp": "63c43741df",
+  "en": "Got the Blaze Gloves!"
+ },
+ {
+  "id": "exe:b31b0",
+  "fp": "4c60d3b19c",
+  "en": "Got the Blaze Boots!"
+ },
+ {
+  "id": "exe:b31c0",
+  "fp": "3ccf963271",
+  "en": "Got the Fire Spirit's Ward!"
+ },
+ {
+  "id": "exe:b31d0",
+  "fp": "435d93c47d",
+  "en": "Got the Flame Boots!"
+ },
+ {
+  "id": "exe:b31dc",
+  "fp": "4729700670",
+  "en": "Got the Flame Gloves!"
+ },
+ {
+  "id": "exe:b31ec",
+  "fp": "df9fed5fa9",
+  "en": "and shattered!"
+ },
+ {
+  "id": "exe:b31fc",
+  "fp": "3620f51419",
+  "en": "The Ring of Revival shone brightly"
+ },
+ {
+  "id": "exe:b3218",
+  "fp": "81ad0423ae",
+  "en": "There was nothing there!"
+ },
+ {
+  "id": "exe:b322c",
+  "fp": "c79cfee296",
+  "en": "Now you can get out of the ship!"
+ },
+ {
+  "id": "exe:b3248",
+  "fp": "ee6204c584",
+  "en": "Got the Ship Key!"
+ },
+ {
+  "id": "exe:b3254",
+  "fp": "502aa76d07",
+  "en": "Got the Golden Key!"
+ },
+ {
+  "id": "exe:b3260",
+  "fp": "e736a9509c",
+  "en": "Got the Gold Key!"
+ },
+ {
+  "id": "exe:b326c",
+  "fp": "791e6457d8",
+  "en": "Got the Magic Key!"
+ },
+ {
+  "id": "exe:b3278",
+  "fp": "4470fc4b73",
+  "en": "Got the Bronze Key!"
+ },
+ {
+  "id": "exe:b3284",
+  "fp": "6f84cd12bb",
+  "en": "Got the Desert Key!"
+ },
+ {
+  "id": "exe:b3290",
+  "fp": "587ab82407",
+  "en": "Got the Lava Key!"
+ },
+ {
+  "id": "exe:b329c",
+  "fp": "bd04611bd8",
+  "en": "Got the Forest Key!"
+ },
+ {
+  "id": "exe:b32a8",
+  "fp": "7b53c75a09",
+  "en": "Got the Wooden Key!"
+ },
+ {
+  "id": "exe:b32b4",
+  "fp": "6dffd3eb60",
+  "en": "Got the Ring of Revival!"
+ },
+ {
+  "id": "exe:b32c0",
+  "fp": "354c8e8cfa",
+  "en": "Got the Dragon Medal!"
+ },
+ {
+  "id": "exe:b32dc",
+  "fp": "e3edad3ba7",
+  "en": "Got the Justice Medal!"
+ },
+ {
+  "id": "exe:b32ec",
+  "fp": "45d19b7ac6",
+  "en": "Got the Dark Medal!"
+ },
+ {
+  "id": "exe:b32f8",
+  "fp": "5407496058",
+  "en": "Got the Light Medal!"
+ },
+ {
+  "id": "exe:b3304",
+  "fp": "b163442d81",
+  "en": "Got the Flame Medal!"
+ },
+ {
+  "id": "exe:b3310",
+  "fp": "a07ce5fc5e",
+  "en": "It's locked."
+ },
+ {
+  "id": "exe:b3328",
+  "fp": "1add3883e5",
+  "en": "Search all over!"
+ },
+ {
+  "id": "exe:b3338",
+  "fp": "164068adce",
+  "en": "There must be something here!"
+ },
+ {
+  "id": "exe:b3350",
+  "fp": "181e34a8da",
+  "en": "Find the door!"
+ },
+ {
+  "id": "exe:b3364",
+  "fp": "cf06bb027f",
+  "en": "If there's a key, there's a door!"
+ },
+ {
+  "id": "exe:b3380",
+  "fp": "b008042d64",
+  "en": "Find that key!"
+ },
+ {
+  "id": "exe:b3394",
+  "fp": "104c13b88f",
+  "en": "The key is lying around somewhere!"
+ },
+ {
+  "id": "exe:b33b0",
+  "fp": "9caffabb62",
+  "en": "Keep beating them up!"
+ },
+ {
+  "id": "exe:b33c8",
+  "fp": "1596dd3af2",
+  "en": "The enemies have the key!"
+ }
+]

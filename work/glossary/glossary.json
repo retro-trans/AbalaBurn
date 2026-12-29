@@ -1,0 +1,46 @@
+{
+ "_note": "Spellings marked 'art' appear in the game's own graphics or English strings and are fixed. Gender is only given where the script or art settles it.",
+ "characters": [
+  {"jp": "ブラッド", "en": "Blood", "src": "art (player select)", "gender": "male", "age": 15, "voice": "Earnest, hot-blooded boy. Mom / Dad.", "role": "Fire user, last village of Felm"},
+  {"jp": "アリエル", "en": "Ariel", "src": "art", "gender": "female", "age": 14, "voice": "Polite, restrained, hesitant; opens up at the end.", "role": "Water user, princess of Farion"},
+  {"jp": "ローズ", "en": "Rose", "src": "art", "gender": "female", "age": 17, "voice": "Tomboyish, direct, protective.", "role": "Lightning user, descendant of Lemuria"},
+  {"jp": "クルード", "en": "Kleude", "src": "art", "gender": "male", "age": 17, "voice": "Gentle boy (boku); flirty in his move comments.", "role": "Wood user, beastfolk shrine keeper"},
+  {"jp": "プーリー", "en": "Pooly", "src": "art", "gender": "male", "age": 13, "voice": "Hyper kid (oira), slangy, stretched vowels.", "role": "Wind user, martial arts pupil"},
+  {"jp": "バイアン", "en": "Bian", "src": "art", "gender": "male", "age": 18, "voice": "Rough adventurer (ore). Pop / Ma.", "role": "Earth user, researcher of the legend"},
+  {"jp": "ネイト", "en": "Nate", "src": "art", "gender": "male", "voice": "Stiff, formal soldier.", "role": "Second lieutenant of Ishtar, time clan, son of Avis by blood"},
+  {"jp": "アキラ", "en": "Aquila", "src": "art", "gender": "female (Yura's mind)", "voice": "Katakana speech = halting machine voice, written with ellipses; normal once she is Yura.", "role": "ES3400, 34th prototype Spirit Machina"},
+  {"jp": "ユラ", "en": "Yura", "src": "disc folder YURA", "gender": "female", "role": "Fire user, Nate's beloved, brain of Aquila"},
+  {"jp": "レムリア", "en": "Lemuria", "src": "art", "gender": "male (called 'old man' by Pooly and Avis)", "voice": "Elevated, slightly archaic, no contractions."},
+  {"jp": "アビス", "en": "Avis", "src": "art (player select). The word is 'abyss', the game spells the name Avis.", "gender": "male", "voice": "Grandiose tyrant.", "role": "King of the human world of old"},
+  {"jp": "バァル", "en": "Baal", "src": "art", "gender": "female", "voice": "Cool and mocking; courteous to Avis."},
+  {"jp": "闇バァル", "en": "Dark Baal", "src": "art shows Evilbaal on the select plate"},
+  {"jp": "光バァル", "en": "Light Baal"},
+  {"jp": "レオン", "en": "Leon", "src": "art", "gender": "male", "voice": "Proud warrior. Blood's father has the same name."},
+  {"jp": "マリー", "en": "Mary", "src": "art", "gender": "female", "role": "Rose's little sister"},
+  {"jp": "ムク", "en": "Muku", "src": "disc folder MUKU", "role": "Mary's puppy"},
+  {"jp": "サルナス", "en": "Salnas", "src": "disc folder SALNAS", "gender": "male", "role": "Kleude's little brother"},
+  {"jp": "ミリア", "en": "Milia", "gender": "female", "role": "Blood's mother"},
+  {"jp": "ガブガブ", "en": "Gabu Gabu", "src": "staff roll (GABU GABU, help messages)"},
+  {"jp": "ガバガバ", "en": "Gaba Gaba"}
+ ],
+ "places": [
+  {"jp": "アスタリカ", "en": "Astterica", "src": "art (title logo: A Battle Legend of Astterica)"},
+  {"jp": "グランロックス", "en": "Granrocks"}, {"jp": "フェルム", "en": "Felm"},
+  {"jp": "ファーリオン", "en": "Farion"}, {"jp": "イシュタール", "en": "Ishtar"},
+  {"jp": "オーディアン", "en": "Audian"}, {"jp": "セサルヒュール", "en": "Sesalhyur"}, {"jp": "イリュー島", "en": "Illyu Island"},
+  {"jp": "アディーナ島", "en": "Adina Island", "src": "exe English string"},
+  {"jp": "聖谷", "en": "Holy Valley", "src": "exe"}, {"jp": "セルジオ島", "en": "Selgeo Island", "src": "exe"},
+  {"jp": "仙山クローム", "en": "Mt. Clome", "src": "exe"}, {"jp": "迷いの森", "en": "Mislead Forest", "src": "exe"},
+  {"jp": "ガンロック平原", "en": "Gunrock Plain", "src": "exe"}, {"jp": "灼熱の砂漠", "en": "Heat Desert", "src": "exe"},
+  {"jp": "ミスリル坑", "en": "Mithril Mine", "note": "the arena card says R.S. Plant"},
+  {"jp": "ニードルエッジ / ニードルマウンテン", "en": "Needle Edge / Needle Mountain", "src": "exe"},
+  {"jp": "聖域", "en": "Sanctuary", "src": "exe"}
+ ],
+ "terms": [
+  {"jp": "八芒", "en": "Octagram"}, {"jp": "鍵 (八芒の鍵)", "en": "key"}, {"jp": "魔石", "en": "magic stone"},
+  {"jp": "精機神", "en": "Spirit Machina"}, {"jp": "封魔の力", "en": "sealing power"},
+  {"jp": "神王", "en": "God King"}, {"jp": "精霊王", "en": "Spirit King"}, {"jp": "時の一族", "en": "time clan"},
+  {"jp": "免許皆伝", "en": "full mastery / master's license"}, {"jp": "ホコラ", "en": "Altar", "src": "exe"},
+  {"jp": "雷玉", "en": "Thunder Orb"}, {"jp": "上段/下段 パンチ・キック", "en": "High/Low Punch, High/Low Kick"}
+ ]
+}

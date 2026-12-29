@@ -1,0 +1,692 @@
+@ exe
+# options
+aae1c Back
+aae24 Default Settings
+aae30 Save/Load
+aae40 Round Time
+aae50 Rounds
+aae5c CPU Level
+aae6c Subtitles
+aae74 BGM
+aae7c Sound Type
+aae8c Controller Setup
+aaea0 Turn Right
+aaea8 Turn Left
+aaeb0 Jump
+aaebc Guard
+aaec4 Low Kick
+aaed0 High Kick
+aaedc Low Punch
+aaee8 High Punch
+aaef4 Mono
+aaf00 Stereo
+aaf0c Off
+aaf14 On
+aaf1c Hide
+aaf28 Show
+aaf34 8
+aaf38 7
+aaf3c 6
+aaf40 5
+aaf44 4
+aaf48 3
+aaf4c 2
+aaf50 1
+aaf54 No Limit
+aaf5c 90
+aaf64 60
+aafd0 Story Mode
+aafe4 Arcade Mode
+# stages
+ab2a4 Needle Edge, the Demon Mountain
+ab2bc Sanctuary
+ab2c4 Altar of Steel  <Mithril Mine>
+ab2e0 Altar of Fire  <Heat Desert>
+ab2fc Altar of Earth  <Gunrock Plain>
+ab31c Altar of Green  <Mislead Forest>
+ab338 Altar of Time  <Mt. Clome>
+ab358 Altar of Wind  <Selgeo Island>
+ab374 Altar of Thunder  <Holy Valley>
+ab38c Altar of Water  <Adina Island>
+ab7f0 Altar of Steel  <Mithril Mine>
+ab80c Altar of Time  <Mt. Clome>
+ab82c Altar of Wind  <Selgeo Island>
+ab848 Altar of Earth  <Gunrock Plain>
+ab868 Altar of Thunder  <Holy Valley>
+ab880 Altar of Green  <Mislead Forest>
+ab89c Altar of Water  <Adina Island>
+ab8bc Altar of Fire  <Heat Desert>
+# save file title parts (written full-width by the build)
+ab510 Aquila
+ab518 Nate
+ab520 Pooly
+ab52c Bian
+ab538 Rose
+ab540 Kleude
+ab54c Ariel
+ab558 Blood
+ab57c AbalaBurn Options/Ranking
+ab5ac AbalaBurn 
+ab5bc  LV
+ab5c8  Stage
+ab5d4  
+ab8d8 Dark
+ab8e0 Dragon
+ab8ec Flame
+ab8f4 Justice
+ab8fc Light
+ab904 Got the %s Medal!
+ab91c Save your data?
+ab938 Yes
+ab940 No
+# special moves
+abcf8 Flare Bird
+abd08 Fire Wave Bomb
+abd20 Fireball Shot
+abd3c Water Drive
+abd50 Cold Ray
+abd60 Water Dragon
+abd74 Rushing Beat
+abd88 Rolling Wheel
+abd9c Sonic Cutter
+abdb0 Thunderball Shot
+abdc8 Thunderball
+abdd8 Air Discharge
+abdec Earth's Wrath
+abdf8 Big Crash
+abe00 Rock Throw
+abe08 Thump 'n' Bump
+abe1c Whoosh God
+abe2c Whoosh Hurricane
+abe40 Dimension Cutter
+abe58 Black Fire
+abe6c Black Hole Beam
+abe84 Hyper Wave Cannon
+# status screen
+abe90 Medals
+abe98 Story Items
+abeac Equipment
+abebc Level
+abec4 Defense
+abecc Right Leg Attack
+abedc Left Leg Attack
+abeec Right Arm Attack
+abefc Left Arm Attack
+abf0c Max Life
+abf18 Closes this screen.
+# Aquila
+ac0b8 I... am... ES3400...
+ac0a0 AQUILA...
+ac08c No. I am Yura.
+ac070 Aquila is the name they gave
+ac054 the 34th prototype combat robot
+ac038 built in the Ishtar army's
+ac018 Spirit Machina project.
+ac000 I am human. I am Yura.
+abfe8 That's right. I'm not Aquila.
+abfcc I'm not some robot.
+abfac If it's Lemuria, the legend,
+abf98 ...then surely...
+abf80 he can turn me back into
+abf64 the human I was. ...Surely.
+abf48 And then I want to see Nate.
+abf30 Yes, the man I love.
+# Nate
+ac23c I am Lieutenant Nate, head of
+ac21c Ishtar's 3rd Special Intel Platoon.
+ac200 I have no memory of my life
+ac1f8 before the army.
+ac1dc I have a pact with the spirit of
+ac1c8 time, so I can only infer that
+ac1ac I was born on Mt. Clome,
+ac190 where the time clan lives.
+ac178 I have little doubt of that,
+ac160 but the truth is uncertain.
+ac144 I want to know. Who, or what,
+ac138 am I?
+ac124 ...If only... if only...
+ac108 If I could find that out...
+ac0ec I feel I could become someone
+ac0d4 other than who I am now...
+# Pooly
+ac2c4 I'm Pooly! I'm thirteen.
+ac2b4 I'm a wind spirit user.
+ac298 Master told me to go find
+ac288 the eight treasures.
+ac26c After this, I get full mastery!
+ac258 I can't waaait.
+# Bian
+ac388 The name's Bian. I'm eighteen!
+ac370 I ain't no old man, got it!?
+ac354 I'm carrying on for my dead pop,
+ac338 researching the legend
+ac32c of Lemuria.
+ac310 Soon. Real soon now.
+ac2f4 That's when we crack the legend.
+ac2e0 Right, Pop...?
+# Rose
+ac414 My name is Rose. I'm seventeen,
+ac408 and I'm a lightning user.
+ac3ec I'm after the creep who
+ac3dc kidnapped my sister Mary.
+ac3c0 When I find him, I'm going to
+ac3a8 beat him black and blue!
+# Kleude
+ac4c8 I'm Kleude. I'm seventeen,
+ac4b4 and a wood spirit user.
+ac498 I thought maybe Lemuria could
+ac478 cure my mom's illness,
+ac460 so I'm gathering the keys.
+ac440 Just hang on a little longer,
+ac430 ...Mom...
+# Ariel
+ac5d4 I'm Ariel, a water spirit user.
+ac5b8 I just came of age. I'm fourteen.
+ac59c I can't laugh, and I can't
+ac58c get angry, either.
+ac570 Because if I do, everyone
+ac568 becomes unhappy.
+ac54c I'll hurt everyone, and make
+ac534 everyone unhappy, and then
+ac518 I'll be left all alone.
+ac4f8 So I mustn't. I can't do it.
+ac4e0 Not laugh, and not get angry...
+# Blood
+ac684 My name's Blood. I'm fifteen,
+ac668 from Felm, the village of fire.
+ac64c I'm on a journey to bring Dad,
+ac630 Mom and all the villagers
+ac614 back to life. Lemuria can do it,
+ac5f4 I'm sure. That's what I believe.
+# equipment
+ac6a0 Attack 10 x3
+ac6b0 Triple Missile
+ac6c4 Attack 10 x2
+ac6d4 Twin Missile
+ac6e4 Attack 10
+ac6f0 Missile
+ac6fc Heavy Arm
+ac70c Power Arm
+ac71c Attack 50
+ac728 Death Elementaler
+ac73c Attack 40
+ac748 Hyper Cannon
+ac75c Attack 30
+ac768 Super Cannon
+ac77c Splint Chain of Time
+ac794 Iron Splint Chain
+ac7ac Splint Chain
+ac7c0 Shining Defender
+ac7dc Moonlight Defender
+ac7f8 Custom Defender
+ac810 Economy Defender
+ac82c I really love them!
+ac848 But...
+ac850 No effect.
+ac85c Wings of Icarus
+ac86c Wind Spirit's Cloth
+ac880 Hemp Gi
+ac88c Both Legs Attack +20
+ac8a0 Gale Boots
+ac8b0 Whirlwind Boots
+ac8c0 Swift Wind Shoes
+ac8cc Hemp Foot Wraps
+ac8d8 Both Arms Attack +30
+ac8ec Shining Fist
+ac904 Both Arms Attack +25
+ac918 Soul Fist
+ac928 Both Arms Attack +20
+ac93c Hammer Knuckles
+ac950 Iron Knuckles
+ac964 Hand Guards
+ac974 Pop's Gloves
+ac984 6 Thunder Orbs
+ac990 5 Thunder Orbs
+ac99c 4 Thunder Orbs
+ac9a8 3 Thunder Orbs
+ac9b4 2 Thunder Orbs
+ac9c0 Attack +5 per Thunder Orb
+ac9dc 1 Thunder Orb
+ac9e8 Tail Attack +20
+ac9fc Defense +20
+aca0c Green Spirit's Ward
+aca1c Tail Attack +15
+aca30 Defense +15
+aca40 Tail Armor
+aca50 Tail Attack +10
+aca64 Tail Band
+aca74 Tail Attack +5
+aca88 Octagram Guardian's Crest
+aca98 Tiger Fangs
+acaac Iron Fangs
+acac0 Sharpened Claws
+acad0 Spirit King's Ward
+acae0 Farion Ornament
+acaf8 Extra attack, power 20
+acb0c Blue Crystal
+acb14 Extra attack, power 15
+acb28 Red Crystal
+acb30 Extra attack, power 10
+acb44 Purple Crystal
+acb4c Extra attack, power 5
+acb60 Green Crystal
+acb68 Defense +10
+acb78 Fire Spirit's Ward
+acb88 Defense +5
+acb94 Shoulder Armor
+acba8 Both Legs Attack +15
+acbbc Blaze Boots
+acbcc Both Legs Attack +10
+acbe0 Flame Boots
+acbec Both Legs Attack +5
+acbfc Felm Boots
+acc10 Both Arms Attack +15
+acc24 Blaze Gloves
+acc34 Both Arms Attack +10
+acc48 Flame Gloves
+acc58 Both Arms Attack +5
+acc68 Felm Gloves
+# story items
+acc7c You're filthy rich!!!
+acc94 Gold Bar
+acc9c Golden Key
+acca8 Magic Key
+accb4 It makes your body lighter!!!
+acccc Floorwalk Cloak
+accdc Bronze Key
+acce8 Blows even big rocks to bits!
+acd08 Bomb
+acd10 Wooden Key
+acd1c Take her to the healing spring!
+acd38 Spring Fairy
+acd44 Forest Key
+acd50 Ship Key
+acd5c You can even walk on lava!
+acd74 Lava Boots
+acd80 Gold Key
+acd8c Desert Key
+acd98 Lava Key
+acdd8 When your health hits 0, it
+acdc0 fully restores you. Handy!
+acda4 But you can only carry one.
+acdf4 Ring of Revival
+ace00 Nothing.
+# medals
+acf00 In Arcade Mode,
+ace10 you can use Dark Baal!
+ace24 Something about it is nasty.
+ace40 Dark Medal
+ace4c you can use Light Baal!
+ace60 It's a dazzling medal.
+ace74 Light Medal
+ace80 you can use Avis!
+ace94 You sense something evil in it.
+aceac Dragon Medal
+acebc you can use Leon!
+aced0 It's hot to the touch.
+acee0 Flame Medal
+aceec you can use Lemuria!
+acf2c "Be resolute. Fight for justice."
+acf14 That's what it seems to say.
+acf48 Justice Medal
+# move notes
+acf8c When your life gauge flashes:
+acf70 I don't... want to use...
+acf58 something... like this...
+acfa8 For now, I must think only
+acfa0 of the Spirit Machina.
+acfc4 No. I'm on a mission.
+acfdc I wonder if Yura is well.
+ad014 Why did I end up losing
+acff8 my memories...?
+ad030 This, too, is an art of time...
+ad094 This is an art of the time clan.
+ad078 Then I must have been born in
+ad060 the time village. Most likely...
+ad048 I don't remember it, but...
+ad0dc Guard + High Punch
+ad0c0 I made this move up myself!
+ad0b0 Awesome, huh!?
+ad118 Master taught me this one, too.
+ad0fc I wish Master would teach me
+ad0f0 lots more stuff.
+ad134 D-pad full circle, High Punch
+ad150 Master taught me this one!
+ad168 It's a new cry of the earth!
+ad180 Get a load of my shoulder!
+ad19c Eat this, you jerk!
+ad1b8 Just get zapped already!
+ad1d0 I said, you'll get a shock!
+ad1e4 You'll get a shock!
+ad1f8 High Punch, High Punch
+ad210 There! Can you dodge it?
+ad228 D-pad left-right, High Punch
+ad244 Come and dance with me.
+ad260 You'll get hurt, baby.
+ad27c I'm not too heavy, am I?
+ad294 D-pad left-right, Low Punch
+ad2b0 Water is scary, isn't it?
+ad2c4 D-pad up-down, High Punch
+ad2e0 Yes. Such a good child.
+ad2f8 High Punch
+ad304 D-pad quarter circle,
+ad318 It burns nice and hot.
+ad328 Low Punch
+ad334 In midair, D-pad quarter circle,
+ad350 But Dad isn't around anymore...
+ad370 Dad taught me this one, too.
+ad390 D-pad up-down, Low Punch
+ad3ac Dad taught me this one.
+ad3cc D-pad quarter circle, Punch
+# memory card
+ad558 Save
+ad560 Load
+ad568 Yes
+ad570 No
+ad578 Back
+ad580 No Memory Card is inserted.
+ad5a4 Please insert a Memory Card into
+ad5c4 Memory Card slot 1.
+ad5e0 Memory Card slot 2.
+ad5fc This Memory Card
+ad620 is not formatted.
+ad634 Format it?
+ad64c There are not enough free blocks.
+ad668 This game uses 1 block.
+ad690 Please insert a Memory Card with
+ad6b4 a free block into slot 1,
+ad71c a free block into slot 2,
+ad6d8 or delete any data you don't need
+ad6fc on the Memory Card screen.
+ad740 A Memory Card error occurred.
+ad768 Make sure it is inserted properly,
+ad788 then try again.
+ad7a0 Checking the Memory Card.
+ad7c8 Saving.
+ad7dc Do not remove the Memory Card.
+ad804 Loading.
+ad818 Save this data?
+ad838 Load this data?
+ad858 Formatting.
+ad870 There is no AbalaBurn data.
+ad894 There is no options data.
+ad8b8 There is no player data.
+ad8dc There is no ranking data.
+ad900 The data version is different.
+ad920 Save complete.
+ad938 Load complete.
+ad950 Overwrite this data?
+ad970 Choose the Memory Card slot
+ad994 that holds the card to use.
+ad9b4 Memory Card slot 1
+ad9cc Memory Card slot 2
+ad9e4 What will you do with the Memory Card?
+ada04 Please choose.
+ada18 Choose the data to load.
+ada3c Player Data
+ada50 Ranking Data
+ada64 Save your data?
+ada80 Which player will load?
+ada98 1P
+adaa0 2P
+# adventure pickups
+b0778 
+b28c4 Your health dropped like crazy!
+b28e0 Your health went down!
+b28f8 Your health went down a little!
+b2914 The enemies took damage!
+b2930 All nearby enemies were wiped out!
+b2948 The enemies' defense went down!
+b2964 The enemies' attack went down!
+b2980 Health fully restored!!!
+b2998 Health restored by 50%!!!
+b2f38 Got the Death Elementaler!
+b2f4c Got the Heavy Arm!
+b2f5c Got the Triple Missile!
+b2f70 Got the Twin Missile!
+b2f8c Got the Hyper Cannon!
+b2fa0 Got the Shining Defender!
+b2fbc Got the Splint Chain of Time!
+b2fd4 Got the Moonlight Defender!
+b2ff0 Got the Custom Defender!
+b3008 Got the Iron Splint Chain!
+b3020 Got the Gale Boots!
+b3030 Got the Wind Spirit's Cloth!
+b3044 Got the Wings of Icarus!
+b3054 Got the Whirlwind Boots!
+b3064 Got the Swift Wind Shoes!
+b3070 Got the Shining Fist!
+b3088 Got the Soul Fist!
+b30a4 Got the Hammer Knuckles!
+b30b8 Got the Iron Knuckles!
+b30cc Got the Hand Guards!
+b30e8 Got another Thunder Orb!
+b30f8 Got a Thunder Orb!
+b3100 Got the Tiger Fangs!
+b3114 Got the Green Spirit's Ward!
+b3124 Got the Tail Armor!
+b3140 Got the Iron Fangs!
+b3154 Got the Tail Band!
+b3164 Got the Blue Crystal!
+b316c Got the Red Crystal!
+b3174 Got the Purple Crystal!
+b317c Got the Green Crystal!
+b3184 Got the Spirit King's Ward!
+b3194 Got the Blaze Gloves!
+b31b0 Got the Blaze Boots!
+b31c0 Got the Fire Spirit's Ward!
+b31d0 Got the Flame Boots!
+b31dc Got the Flame Gloves!
+b31fc The Ring of Revival shone brightly
+b31ec and shattered!
+b3218 There was nothing there!
+b3248 Got the Ship Key!
+b322c Now you can get out of the ship!
+b3254 Got the Golden Key!
+b3260 Got the Gold Key!
+b326c Got the Magic Key!
+b3278 Got the Bronze Key!
+b3284 Got the Desert Key!
+b3290 Got the Lava Key!
+b329c Got the Forest Key!
+b32a8 Got the Wooden Key!
+b32b4 Got the Ring of Revival!
+b32c0 Got the Dragon Medal!
+b32dc Got the Justice Medal!
+b32ec Got the Dark Medal!
+b32f8 Got the Light Medal!
+b3304 Got the Flame Medal!
+b3310 It's locked.
+b33c8 The enemies have the key!
+b33b0 Keep beating them up!
+b3394 The key is lying around somewhere!
+b3380 Find that key!
+b3364 If there's a key, there's a door!
+b3350 Find the door!
+b3338 There must be something here!
+b3328 Search all over!
+@ 2614
+02bc Leave the ship and set out to find
+02a0 the magic stones! Run all around!
+0290 Look for the pier!
+0278 Blue medicine restores health!
+025c Urk! Red medicine is poison!
+0244 The purple jar fully restores health!
+0228 The hourglass stops the enemies!
+020c With a ?, anything could happen!
+01f0 Jump your way up the stairs!
+01d8 {9} is the Jump button!
+01bc Now then, we've reached Adina Island.
+01a8 Leave the ship and go exploring!
+0194 Use the D-pad to move!
+0180 {e}{f} are the Turn buttons!
+0168 {a} is the High Punch button!
+0150 {d} is the Low Kick button!
+0134 That's all you need for now.
+0118 Warm up on those rats over there!
+00fc Here's some important advice!
+00e8 {8} is the Guard button!
+00d0 {8} held down plus the D-pad
+00b4 makes you walk! This is important!
+0098 That map is a save point.
+007c Saving often is the key to winning!
+0068 Something is written here.
+0048 "Wow, amazing! I'm flying through
+0034 the sky. How lovely."
+0018 ...I can't see any sky...
+0004 What is this???
+@ 2615
+0190 If you find something like a switch,
+0178 try going up close to it!
+0164 Something is written here.
+0144 "...Why can't I get out
+0128 of this hole...?"
+010c Did that enemy just now write this?
+00f0 The 2nd stone is here, in Holy Valley!
+00d4 Here's a little advice!
+00b8 If you get lost, press the Start
+009c button and choose Map!
+0080 If you don't know what to do,
+0068 choose Help!
+004c It's sudden, but here's some advice.
+0030 You don't need it, but it's handy:
+0018 {e}{f} pressed together
+0004 will turn you right around!
+@ 2616
+011c If I were light enough not to
+0100 make the floor fall... Any ideas?
+00e4 Got the Floorwalk Cloak!
+00c8 Your body feels lighter.
+00ac This floor is going to fall!
+0090 The 3rd stone is on Selgeo Island!
+0074 So here's yet more advice!
+0058 You can go inside every house!
+003c But it's good to remember that
+0020 there are some you can't enter until
+0004 you've done something else first!!!
+@ 2617
+0244 {8} held down plus the D-pad
+0234 lets you walk!!!
+0218 The 4th stone is on Mt. Clome!
+01fc And here's yet more advice!
+01e0 There are ghosts here,
+01c4 so run away! They're scary, right?
+01a8 Also, there are moving floors here,
+018c so I want you to remember this.
+0170 To adjust where you're standing, it's
+0158 {8} held down plus the D-pad.
+0138 Huh? Who am I, you ask???
+011c And how do I know so much?
+0100 ...Let's see. You may find out
+00e4 once you've collected a few more
+00c8 magic stones. Oh, and you can
+00ac call me any time with Help!
+0098 Something is written here.
+007c "I don't care what happens
+0074 to me.
+0058 But please, let this child, at least,
+003c stay safe..."
+0020 .............
+0004 Can you feel a mother's love?
+@ 2618
+016c Take the cute fairy
+0154 to the healing spring.
+0138 I hurt my wing, and I can't fly.
+011c Take me to the healing spring.
+010c Thank you!
+00f0 To repay you, I'll take you to
+00d8 a lovely place that has a key.
+00c4 Your health was restored.
+00a8 The 5th stone is in Mislead Forest!
+008c So here's yet more advice!
+0070 Even if you get lost in the forest,
+0054 remember you can always see the Map!
+0038 Also, the "? boxes" that sometimes
+001c appear when you beat enemies don't
+0004 always bring good things!!!
+@ 2619
+0260 If the rocks on the track were gone,
+0244 what would happen to the minecart?
+0228 How's the minecart doing?
+0204 What should I blow up?
+01ec Can I break this rock???
+01dc Let's give it a try!
+01c0 The 6th stone is on Gunrock Plain!
+01a4 Now that you've come this far,
+0190 you won't need any advice!
+0170 Huh? Who am I, you ask?
+0154 ...I'm one of the people
+0138 who have met Lemuria...
+011c I couldn't seal Avis away, and now
+0100 all I can do is help you as
+00e4 a voice from the heavens. But call
+00c8 me any time with Help!
+00b4 Something is written here!
+00a0 "Go by Minecart!
+0084 Service starts April 17, Gabu Year."
+006c ...What is this!?...
+0054 A commercial for something???
+0038 "I'm not moving yet!!!"
+001c That's what it seems to say!
+0004 You're sucked into another dimension!
+@ 2620
+00a8 Even the lava won't feel hot!
+008c The 7th stone is in the Heat Desert!
+0070 Here's some advice you'll like.
+0054 I bet you have a few medals by now.
+0038 Collect six medals of the same kind,
+001c and something good will happen
+0004 in Arcade Mode!
+@ 2621
+0470 Hmm, I have no idea! There's no key
+0454 lying around, and no enemy has one.
+0438 But you're almost there!
+042c Lemuria is close!
+0418 Do your best!
+03fc            - Gabu Gabu, Help Desk
+03dc You're filthy rich!!!
+03c0 If you don't have a key,
+03b8 just make one.
+03a0 You'll need materials for that.
+038c That's it, that's it!♪♪♪
+0370 Okay, I'll start up the press.
+0354 Hurry up and make the key!
+0340 See? It's done!♪
+032c Something is written here.
+0310 "I am Gaba Gaba!
+02f4 I'm on a journey, chasing
+02d8 the legend of Lemuria. Just a bit
+02c0 more, and I'll meet Lemuria!
+02a4 Then this world, the money and
+028c the women will all be mine.
+0278 Gah ha ha!!!"
+025c If Lemuria sees through a wicked
+0240 wish like this one, you'll be cast
+022c down to the underworld!
+0214 Will you be all right?
+01f8 The last stone is in Mithril Mine!
+01dc Here's my last piece of advice!
+01c0 Even in dark places, go on with
+01a8 courage and the way will open!
+018c Also, there may be some kind of note
+0170 in what looks like a mere dead end!
+0158 "I am Gabu Gabu!
+013c When that time comes, peace
+0128 will visit this world."
+010c This is a note I left!
+00f0 I wasn't able to
+00e0 seal Avis away...
+00c4 "I don't wanna be a robot!
+00a8 I don't want to be the 28th
+008c Spirit Machina! Somebody help!
+0070     ...Scorpion..."
+0054 Poor thing. This note was written
+0038 before its author became Tank No.28,
+0020 which you beat just now...
+0004        May they rest in peace.
+@ 2619
+0220 Got the Bomb!
+@ 2620
+00c0 Got the Lava Boots!
+@ 2621
+03f4 Got the Gold Bar!
