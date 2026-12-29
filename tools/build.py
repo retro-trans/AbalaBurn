@@ -9,7 +9,7 @@ from filetable import entries
 from scriptfmt import parse, build as build_script
 from cdsector import make_form1
 import font, vwf
-VERSION = '0.1.1'
+VERSION = '0.8.0'
 OUT = ROOT/'work/output'; NAME = f'AbalaBurn (English) v{VERSION}'
 T = ROOT/'work/translation/en'; RAWDIR = ROOT/'work/source/files'
 BASE = vwf.BASE; EXE_LBA = 28; CODE_END = 0xAA800

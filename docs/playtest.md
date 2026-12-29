@@ -1,5 +1,7 @@
 # Playtest record, version 0.1.0
 
+Version 0.8.0 is the same disc image as 0.1.1, byte for byte, so the results for 0.1.1 below apply to it.
+
 Emulator only (private DuckStation, software renderer, muted). Nothing here was tested on a console.
 The pictures and saves under `work/playtests/` are kept locally and are not in the repository.
 Pictures: `work/playtests/abalaburn-20261228-1250/index.html`, labelled menus: `work/ui/`.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+
+First public release. The disc image is the same as 0.1.1, byte for byte; only the version number is new. It includes everything
+listed under 0.1.0 and 0.1.1.
+
 ## 0.1.1 (not released)
 
 - "!" and "?" redrawn. Both stopped two rows above the line the letters stand on, and "!" was one pixel wide and touched
